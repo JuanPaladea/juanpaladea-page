@@ -35,8 +35,22 @@ export const career: CareerEntry[] = [
       es: "Chatty, plataforma de CRM y automatizaciones sobre WhatsApp",
     },
     description: {
-      en: "I take clients from implementation to day-to-day operation. I design the AI agents and automations that handle their conversations, and set up the metrics they use to measure campaigns and sales and decide what to change.",
-      es: "Acompaño a los clientes desde la implementación hasta la operación diaria. Diseño los agentes de IA y las automatizaciones que atienden sus conversaciones, y armo las métricas con las que miden campañas y ventas y deciden qué cambiar.",
+      en: "I run implementations end to end, from learning how a client sells to day-to-day operation. I design the AI agents, service flows, follow-ups and funnels each company uses to serve and sell over WhatsApp, audit conversations and set up the metrics that turn into concrete changes.",
+      es: "Llevo implementaciones de punta a punta, desde relevar cómo vende el cliente hasta la operación diaria. Diseño los agentes de IA, flujos de atención, seguimientos y embudos con los que cada empresa atiende y vende por WhatsApp, audito conversaciones y armo las métricas que se convierten en cambios concretos.",
+    },
+  },
+  {
+    id: "utn-ai-program",
+    kind: "work",
+    period: { en: "Several cohorts", es: "Varias camadas" },
+    title: { en: "Teaching Assistant", es: "Ayudante" },
+    organization: {
+      en: "UTN Buenos Aires, Executive Program in Artificial Intelligence (in person)",
+      es: "UTN Buenos Aires, Programa Ejecutivo Presencial de Inteligencia Artificial",
+    },
+    description: {
+      en: "A hands-on program where each participant works on a real project. In class I worked through with each of them how to apply AI to it.",
+      es: "Un programa práctico en el que cada participante trabaja sobre un proyecto real. En clase resolvía con cada uno cómo aplicar IA a su proyecto.",
     },
   },
   {
@@ -50,8 +64,8 @@ export const career: CareerEntry[] = [
       es: "Instituto Multidisciplinario de Investigaciones en Patologías Pediátricas (IMIPP)",
     },
     description: {
-      en: "I manage procurement, payments and financial tracking, and invoice diagnostic, genomic and educational services. I maintain the regulatory and bioethics documentation, the equipment inventory and the IT infrastructure, and I built the institute's website. This role is where Vialo was born.",
-      es: "Gestiono compras, pagos y seguimiento financiero, y facturo servicios diagnósticos, genómicos y educativos. Mantengo la documentación regulatoria y de bioética, el inventario de equipamiento y la infraestructura informática, y construí el sitio del instituto. De esta función nació Vialo.",
+      en: "I manage procurement, payments, budgets and expense reporting, and invoice diagnostic, genomic and educational services. I automated administrative work with Node.js and Claude, maintain the regulatory and bioethics records, the equipment inventory and the IT infrastructure, and built the institute's website. This role is where Vialo was born.",
+      es: "Gestiono compras, pagos, presupuesto y rendiciones, y facturo servicios diagnósticos, genómicos y educativos. Automaticé tareas administrativas con Node.js y Claude, mantengo la documentación regulatoria y de bioética, el inventario de equipamiento y la infraestructura informática, y construí el sitio del instituto. De esta función nació Vialo.",
     },
   },
   {

@@ -1,13 +1,14 @@
 # LinkedIn
 
-Texto listo para pegar en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
-junto con el sitio y los CVs.
+Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
+junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
-**Última revisión:** 2026-11-01. Todavía no se comparó contra el perfil publicado.
+**Última revisión:** 2026-12-20, comparado contra el perfil publicado.
 
 ## Titular
 
-Desarrollador Full-stack | APIs, automatizaciones y agentes de IA | Creador de Vialo
+- ES: Desarrollador Full-stack | APIs, automatizaciones y agentes de IA | Creador de Vialo
+- EN: Full-stack Developer | APIs, Automation & AI Agents | Creator of Vialo
 
 ## Acerca de
 
@@ -15,36 +16,61 @@ Llegué al software desde un hospital, y eso cambia cómo lo construyo.
 
 Me formé como Técnico en Radiología en la UBA y desde 2021 trabajo en el IMIPP, un instituto de
 investigación en patologías pediátricas del CONICET y el Ministerio de Salud de la Ciudad de
-Buenos Aires. De esa función nació Vialo, la plataforma de gestión para laboratorios de
-investigación que construí y que reúne muestras, equipos, insumos, temperaturas y protocolos.
+Buenos Aires, en el Hospital de Niños Ricardo Gutiérrez. Ahí facturo servicios diagnósticos y
+genómicos, llevo presupuestos y rendiciones, y automaticé buena parte de ese trabajo
+administrativo. De esa función nació Vialo, la plataforma de gestión para laboratorios de
+investigación que construí: muestras, equipos, insumos, temperaturas, servicios, presupuesto y
+documentos en un solo lugar.
 
-Hoy también trabajo en Customer Success en Chatty, una plataforma de CRM y automatizaciones sobre
-WhatsApp, donde diseño agentes de IA, automatizaciones y métricas a medida.
+En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, trabajo en Customer Success.
+Implemento la plataforma con cada cliente y diseño los agentes de IA, flujos de atención,
+seguimientos y métricas con los que atienden y venden.
+
+También fui ayudante en el Programa Ejecutivo Presencial de Inteligencia Artificial de la UTN
+Buenos Aires, donde cada participante aplica IA a un proyecto real de su trabajo.
 
 Construyo productos completos, de la base de datos a la interfaz, con Node.js, TypeScript,
-PostgreSQL, React y Next.js. Trabajo en español e inglés (C2).
+PostgreSQL, React y Next.js. Me gusta poner las reglas importantes en la base de datos y modelar
+los procesos desde cómo se trabajan de verdad.
 
-## Experiencia: Desarrollador de Software
+Trabajo en español e inglés (C2).
 
-**Independiente**, dic 2022 — presente
+## Experiencia
 
-Diseño y publico productos web de punta a punta: esquema de base de datos, APIs en Node.js y
-TypeScript, interfaces en React y Next.js, y despliegue. Las reglas que importan viven en
-PostgreSQL: seguridad por filas, triggers y funciones transaccionales.
+- **Desarrollador de Software**, autónomo, remoto, dic 2022 — presente. Productos web de punta a
+  punta; nombra Vialo, Libelulis y En una nota.
+- **Customer Success**, Chatty, oct 2025 — presente. Implementaciones, agentes de IA, flujos,
+  seguimientos, embudos, auditorías y métricas, pruebas del producto y documentación.
+- **Administración y sistemas**, IMIPP, feb 2021 — presente. Facturación, compras, presupuesto y
+  rendiciones, automatizaciones con Node.js y Claude, documentación regulatoria, inventario,
+  sistemas y el sitio del instituto. Termina en "De esta función nació Vialo".
+- **Ayudante**, UTN Buenos Aires, medio tiempo, presencial, jul 2026 — dic 2026. Varias camadas
+  del Programa Ejecutivo Presencial de Inteligencia Artificial. En LinkedIn lleva fechas porque el
+  formulario las exige; en el sitio y los CVs va sin fecha.
+- **Escribanía Pradelli**: escribanía contratada por el Banco de la Nación Argentina y el Banco
+  Provincia para la gestión de créditos hipotecarios.
 
-## Experiencia: IMIPP
+## Formación
 
-**Administración y sistemas**, feb 2021 — presente
-
-Gestiono compras, pagos y seguimiento financiero, y facturo servicios diagnósticos, genómicos y
-educativos. Mantengo la documentación regulatoria y de bioética, el inventario de equipamiento y
-la infraestructura informática. De esta función nació Vialo, la plataforma de gestión para
-laboratorios de investigación que hoy desarrollo.
+- Ciencias de la Computación, UBA, 2022 — 2023: dos años de cursada, sin título.
+- Técnico Radiólogo, UBA.
+- Bioquímica, UBA: carrera no finalizada.
+- Autodidacta, desde jun 2021.
 
 ## Proyectos
 
-- **Vialo** · vialolab.com: gestión de laboratorios de investigación, con demo pública en
-  vialolab.com/demo. Nace de mi función como personal del IMIPP.
+Los tres van asociados a la experiencia de Desarrollador de Software. LinkedIn no ofrece versión en
+español de los proyectos, así que se ven en inglés en los dos idiomas.
+
+- **Vialo** · vialolab.com: gestión de laboratorios de investigación, nueve módulos, demo pública
+  en vialolab.com/demo. Nace de mi función como personal del IMIPP.
 - **Libelulis** · libelulis.com.ar: tienda de accesorios marmolados hechos a mano, con panel de
   gestión.
 - **En una nota · Ensalada mixta** · enunanota.com.ar: juego para cantar con amigos.
+- **Backend E-Commerce**: el proyecto del curso de Coderhouse, que sigue publicado.
+
+## Aptitudes
+
+Las que conviene fijar como principales: Node.js, TypeScript, PostgreSQL, AI Agents, Next.js
+(todavía sin fijar). Sumadas en diciembre de 2026: Next.js, AI Agents, Supabase, REST APIs, Process Automation, WhatsApp Business API, Model
+Context Protocol (MCP), Customer Success, Software Implementation e Invoicing.
