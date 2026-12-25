@@ -8,8 +8,7 @@ export const ui = {
   mainNav: { en: "Main", es: "Principal" },
   mobileNav: { en: "Mobile", es: "Móvil" },
 
-  toLight: { en: "Switch to light theme", es: "Cambiar a tema claro" },
-  toDark: { en: "Switch to dark theme", es: "Cambiar a tema oscuro" },
+  switchTheme: { en: "Switch between light and dark theme", es: "Cambiar entre tema claro y oscuro" },
   languageLabel: { en: "Language", es: "Idioma" },
   switchToSpanish: { en: "Ver en español", es: "Ver en español" },
   switchToEnglish: { en: "View in English", es: "View in English" },
@@ -35,7 +34,6 @@ export const ui = {
   opensInNewTab: { en: "opens in a new tab", es: "se abre en una pestaña nueva" },
   sourceOnGitHub: { en: "source code on GitHub", es: "código fuente en GitHub" },
   code: { en: "Code", es: "Código" },
-  certificateOf: { en: "certificate", es: "certificado" },
 
   contactTitle: { en: "Contact me", es: "Escribime" },
   contactBlurb: {

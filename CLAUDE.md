@@ -28,7 +28,9 @@ solo después de que Juan apruebe ese cambio puntual.
 ### Experiencia actual
 
 - **Customer Success en Chatty** (oct 2025 — presente): CRM y automatizaciones sobre WhatsApp.
-  Implementación, agentes de IA, automatizaciones y métricas a medida.
+  **El trabajo es encontrar soluciones para los dolores de los clientes en su atención por WhatsApp
+  y mejorar sus ventas.** Puede ser organización, CRM o automatizaciones, con agentes de IA o sin
+  ellos: la IA es un medio posible, nunca el titular. Lo pidió Juan expresamente.
 - **Desarrollador de software independiente** (dic 2022 — presente).
 - **Administración y sistemas en el IMIPP** (feb 2021 — presente): instituto de investigación en
   patologías pediátricas, unidad ejecutora del CONICET y el Ministerio de Salud de la Ciudad de
@@ -47,8 +49,8 @@ solo después de que Juan apruebe ese cambio puntual.
 Orden en el sitio: Vialo, Libelulis, En una nota.
 
 - **Vialo** (vialolab.com, demo pública en vialolab.com/demo): plataforma de gestión para
-  laboratorios de investigación, con ocho módulos. Muestras, equipos, insumos, temperaturas y
-  protocolos, con permisos por rol e historial de cada cambio.
+  laboratorios de investigación, con nueve módulos: Biobanco, Equipos, Insumos, Monitoreo,
+  Servicios, Presupuesto, Documentos (antes Protocolos), Seguridad e Higiene y Bioterio. Con permisos por rol e historial de cada cambio.
   **Siempre aclarar que nace de la función de Juan como personal del IMIPP.** Código privado.
 - **Libelulis** (libelulis.com.ar): tienda de accesorios marmolados hechos a mano. Next.js,
   Supabase y Netlify, con pedidos por WhatsApp, reserva de piezas y panel de gestión. Reemplaza a
@@ -64,7 +66,8 @@ menciona, ya no usa Firestore: el contenido pasó al repositorio.
 Juan expresamente.
 
 **Las capturas de proyectos llevan solo datos de ejemplo.** Las de Vialo salen de su demo pública.
-Las del panel de Libelulis necesitan datos ficticios, porque el panel real tiene datos de clientes.
+Las del panel de Libelulis necesitan datos ficticios, porque el panel real tiene datos de clientes:
+las actuales salen de una copia local con clientes y cifras inventados.
 
 ## Reglas de contenido
 
@@ -80,8 +83,11 @@ Las del panel de Libelulis necesitan datos ficticios, porque el panel real tiene
 
 ## Diseño
 
-- **Orden de la portada:** hero, Proyectos, Sobre mí, Experiencia, la sección animada,
-  Habilidades, Certificaciones y Contacto. Los proyectos van primero porque son la prueba.
+- **Orden de la portada:** hero, Proyectos, Sobre mí, Experiencia, Habilidades,
+  Certificaciones y Contacto. Los proyectos van primero porque son la prueba.
+- **La portada va corta.** Habilidades muestra solo las herramientas detrás de los proyectos (la
+  lista completa está en el CV), las certificaciones van en una línea cada una, y el recorrido de un
+  cambio vive en la página de Vialo. Lo pidió Juan expresamente.
 - En Experiencia y en los CVs, el rol de desarrollador va antes que Customer Success.
 - **Un solo borde izquierdo.** Nada de columnas centradas en la página ni subtítulos alineados a
   la derecha: todo arranca alineado con los títulos de sección. Lo pidió Juan expresamente.
@@ -102,4 +108,5 @@ Las del panel de Libelulis necesitan datos ficticios, porque el panel real tiene
   copia fuera de OneDrive.
 - Nunca commitear directo en `main`: Vercel despliega producción desde esa rama. Publicar
   requiere el OK de Juan.
+- Antes de cerrar un cambio: `npm test`, `npm run lint` y `npm run build`. No hay CI que los corra.
 - Los PDFs del CV se regeneran con Chrome headless (ver `README.md`) y deben seguir en dos páginas.

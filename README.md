@@ -27,6 +27,8 @@ npm run dev
 | `npm run build`   | Type-check and build to `dist/`       |
 | `npm run preview` | Serve the production build locally    |
 | `npm run lint`    | Run ESLint over the project           |
+| `npm test`        | Language, routes, contact form, images |
+| `npm run images`  | Write the WebP versions of `public/img` |
 
 ## Environment variables
 
@@ -72,15 +74,19 @@ public/
 ├─ icons/              Tech logos (local SVGs, no third-party hotlinking)
 └─ img/                Portrait, project shots, certificates, share image
 scripts/
-└─ projectPages.ts     Build step: static pages with their own metadata and no-JavaScript content
+├─ images.mjs          Writes the WebP versions the site serves
+└─ projectPages.ts     Build step: every address already rendered, with its own metadata
 src/
 ├─ components/
-│  ├─ motion/          Motion graphics (signal field, project covers, marquee…)
+│  ├─ motion/          Motion graphics (signal field, project covers…)
 │  ├─ ui/              Shared building blocks (Section, SectionHeading, TechChip, icons)
 │  └─ *Component.tsx   One component per page section
 ├─ data/               Site content: profile, career, skills, projects, certs, UI strings
 ├─ hooks/              Scroll, visibility and media-query hooks behind the motion
 ├─ preferences/        Language and theme context, and the language-in-the-address rules
+├─ analytics.ts        Counts clicks on the CV, the demos and the ways to get in touch
+├─ images.ts           The srcset of every image
+├─ entry-server.tsx    Renders one address to HTML, for the build
 ├─ router.ts           Two-route History API router, no dependency
 ├─ App.tsx             Route switch and section composition
 ├─ index.css           Colour tokens, focus states, reduced-motion rules
@@ -98,8 +104,11 @@ Link previews and some crawlers do not run JavaScript, so
 `scripts/projectPages.ts` writes a real file for each address at build time, in
 both languages: the home page (`dist/index.html`, `dist/es/index.html`) and each
 project (`dist/projects/<id>/index.html`, `dist/es/projects/<id>/index.html`),
-with its own title, description, image and `hreflang` pair. Every page carries
-its content inside `<noscript>`. Because those files exist, the host needs no
+with its own title, description, image and `hreflang` pair. Every page arrives
+already rendered: the build compiles the app for Node (`src/entry-server.tsx`)
+and writes the HTML React would draw, and `main.tsx` hydrates it. Anything the
+first render reads from the browser has to have the same value in the build, or
+React redraws the page; `tests/pages.test.tsx` fails if that happens. Because those files exist, the host needs no
 SPA rewrite, and any other path gets `public/404.html` with a real 404.
 
 The same step writes a Content Security Policy into each of those pages as a
@@ -168,18 +177,33 @@ the page or right-align a subtitle.
 ### Motion
 
 The motion is drawn from the work it describes: one change travels through Vialo
-to its history as you scroll, and each project cover animates the decision that
+to its history on its case page, and each project cover animates the decision that
 defines it. There is no animation library, just CSS, SVG, one canvas and
 `IntersectionObserver`. The portrait stays a still photo.
 
 - `motion.css` holds every keyframe. Base styles are the finished state, so
-  turning animation off leaves a complete page.
-- `prefers-reduced-motion` is honoured everywhere: the pinned section renders
-  in normal flow, the canvas paints one still frame, and loops do not run.
+  turning animation off leaves a complete page. What waits hidden for a scroll
+  is scoped to `.js`, a class the inline script adds, so it shows without it.
+- `prefers-reduced-motion` is honoured everywhere: content shows at
+  once, the canvas paints one still frame, and loops do not run.
 - Looping pieces stop while off screen (`useOnScreen`), and scroll-driven pieces
   write to the DOM once per frame (`useScrollFrame`) without re-rendering React.
 - Route changes and the theme toggle use the View Transitions API where it
   exists and simply happen without it.
+
+### Images
+
+`npm run images` writes three WebP sizes next to each project shot and the
+portrait, and `src/images.ts` builds the `srcset`. The JPG originals stay for
+link previews. A new project shot has to be called `project-*.jpg`.
+
+### Clicks
+
+A link with a `data-click` attribute is counted under that name. Vercel stores
+custom events only on paid plans, so each click is sent as a view of
+`/clic/<name>` and appears in the Pages list of Web Analytics. Those views add
+to the page view total and to the monthly allowance; filter `/clic` out to read
+real visits.
 
 ## Notes
 

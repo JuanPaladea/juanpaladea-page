@@ -1,8 +1,11 @@
+import { pipelineTitle } from "../data/pipeline";
 import { projects } from "../data/projects";
 import { projectDetails } from "../data/projectDetails";
 import { ui } from "../data/ui";
+import { shotSet } from "../images";
 import { usePreferences } from "../preferences/context";
 import { projectPath } from "../router";
+import ChangePath from "./ChangePath";
 import ProjectCover from "./motion/ProjectCover";
 import InternalLink from "./ui/InternalLink";
 import TechChip from "./ui/TechChip";
@@ -37,6 +40,7 @@ const ProjectPage = ({ id }: { id: string }) => {
         <div className="mt-6 flex flex-wrap gap-3">
           <a
             href={project.demo}
+            data-click={`demo-${id}`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
@@ -45,7 +49,7 @@ const ProjectPage = ({ id }: { id: string }) => {
             <ExternalLinkIcon className="h-4 w-4" />
           </a>
           {project.repo ? (
-            <a href={project.repo} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+            <a href={project.repo} data-click={`codigo-${id}`} target="_blank" rel="noopener noreferrer" className="btn-ghost">
               <GitHubIcon className="h-4 w-4" />
               {t(ui.code)}
             </a>
@@ -59,6 +63,8 @@ const ProjectPage = ({ id }: { id: string }) => {
         <ProjectCover id={id} className="overflow-hidden rounded-xl border border-line" />
         <img
           src={project.image}
+          srcSet={shotSet(project.image)}
+          sizes="(min-width: 1024px) 45vw, 95vw"
           alt={t(project.imageAlt)}
           width={project.imageWidth}
           height={project.imageHeight}
@@ -84,6 +90,8 @@ const ProjectPage = ({ id }: { id: string }) => {
                   <figure key={screen.src}>
                     <img
                       src={screen.src}
+                      srcSet={shotSet(screen.src)}
+                      sizes="(min-width: 1024px) 60vw, 95vw"
                       alt={t(screen.alt)}
                       width={screen.width}
                       height={screen.height}
@@ -95,6 +103,13 @@ const ProjectPage = ({ id }: { id: string }) => {
                   </figure>
                 ))}
               </div>
+            </>
+          )}
+
+          {id === "vialo" && (
+            <>
+              <h2 className="title-font mt-10 text-2xl font-semibold text-heading">{t(pipelineTitle)}</h2>
+              <ChangePath />
             </>
           )}
 

@@ -13,8 +13,7 @@ const buttonClass =
  * buttons rather than a toggle, so the current language is always announced.
  */
 const PreferenceToggles = ({ className = "" }: { className?: string }) => {
-  const { lang, setLang, theme, toggleTheme, t } = usePreferences();
-  const isDark = theme === "dark";
+  const { lang, setLang, toggleTheme, t } = usePreferences();
 
   // The new theme opens as a circle from the button that asked for it.
   const switchTheme = (event: MouseEvent<HTMLButtonElement>) => {
@@ -62,11 +61,13 @@ const PreferenceToggles = ({ className = "" }: { className?: string }) => {
       <button
         type="button"
         onClick={switchTheme}
-        aria-label={t(isDark ? ui.toLight : ui.toDark)}
-        title={t(isDark ? ui.toLight : ui.toDark)}
+        aria-label={t(ui.switchTheme)}
+        title={t(ui.switchTheme)}
         className={`${buttonClass} h-9 w-9`}
       >
-        {isDark ? <SunIcon className="h-5 w-5" /> : <MoonIcon className="h-5 w-5" />}
+        {/* CSS picks the icon, so the HTML of the build is right in both themes. */}
+        <SunIcon className="hidden h-5 w-5 dark:block" />
+        <MoonIcon className="h-5 w-5 dark:hidden" />
       </button>
     </div>
   );

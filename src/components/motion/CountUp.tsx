@@ -8,7 +8,8 @@ const DURATION_MS = 800;
 /** Counts up the first time it scrolls into view. Screen readers get the total. */
 const CountUp = ({ value, suffix = "" }: { value: number; suffix?: string }) => {
   const { ref, isInView } = useInView<HTMLSpanElement>();
-  const [shown, setShown] = useState(() => (prefersReducedMotion() ? value : 0));
+  // The real figure until the count starts, so the page never says zero.
+  const [shown, setShown] = useState(value);
   const started = useRef(false);
 
   useEffect(() => {

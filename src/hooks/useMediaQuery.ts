@@ -16,7 +16,13 @@ export const useMediaQuery = (query: string) => {
     [query],
   );
 
-  return useSyncExternalStore(subscribe, () => window.matchMedia(query).matches);
+  // The build has no media queries: its HTML assumes no match, and React
+  // corrects it right after picking the page up.
+  return useSyncExternalStore(
+    subscribe,
+    () => window.matchMedia(query).matches,
+    () => false,
+  );
 };
 
 export const useReducedMotion = () => useMediaQuery(REDUCED_MOTION);

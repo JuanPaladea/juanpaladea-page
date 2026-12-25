@@ -3,7 +3,6 @@ import { Toaster } from "react-hot-toast";
 import HeaderComponent from "./components/HeaderComponent";
 import HeroComponent from "./components/HeroComponent";
 import AboutMeComponent from "./components/AboutMeComponent";
-import PipelineComponent from "./components/PipelineComponent";
 import ExperienceComponent from "./components/ExperienceComponent";
 import ProjectsComponent from "./components/ProjectsComponent";
 import TechnologiesComponent from "./components/TechnologiesComponent";
@@ -60,7 +59,6 @@ function App() {
             <ProjectsComponent />
             <AboutMeComponent />
             <ExperienceComponent />
-            <PipelineComponent />
             <TechnologiesComponent />
             <CertificationsComponent />
             <ContactForm />

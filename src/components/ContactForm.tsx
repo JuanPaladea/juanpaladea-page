@@ -3,6 +3,7 @@ import type { ChangeEvent, FormEvent } from "react";
 import { flushSync } from "react-dom";
 import emailjs from "@emailjs/browser";
 import toast from "react-hot-toast";
+import { trackClick } from "../analytics";
 import { location, sectionCopy, site } from "../data/site";
 import { ui } from "../data/ui";
 import { usePreferences } from "../preferences/context";
@@ -19,8 +20,11 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 /** In the order they appear, which is the order focus looks for an error. */
 const FIELDS = ["email", "message"] as const;
 
-/** A field hidden from people. Only a script filling in every input reaches it. */
-const TRAP_FIELD = "website";
+/**
+ * A field hidden from people. Only a script filling in every input reaches it.
+ * The name says nothing a browser could take for a saved address or website.
+ */
+const TRAP_FIELD = "leave_empty";
 
 /** Errors are stored localized so they re-render in the chosen language. */
 type Errors = Partial<Record<(typeof FIELDS)[number], Localized<string>>>;
@@ -68,16 +72,12 @@ const ContactForm = () => {
       return;
     }
 
-    // Nobody can see or reach the trap field, so anything in it came from a
-    // bot. It gets the same answer as a real message and nothing is sent.
-    if (new FormData(form).get(TRAP_FIELD)) {
-      toast.success(t(ui.toastSuccess));
-      form.reset();
-      setFormData({ email: "", message: "" });
-      return;
-    }
+    // Nobody can see the trap field, so it was most likely a bot. An extension
+    // that fills in forms could reach it too, so it never claims the message
+    // was sent: the text stays there and the visitor gets the address.
+    const trapped = Boolean(new FormData(form).get(TRAP_FIELD));
 
-    if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
+    if (trapped || !SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
       toast.error(`${t(ui.toastUnavailable)} ${site.email}`);
       return;
     }
@@ -89,6 +89,7 @@ const ContactForm = () => {
         success: t(ui.toastSuccess),
         error: t(ui.toastError),
       });
+      trackClick("mensaje-enviado");
       // Only wipe the message once it is safely delivered.
       setFormData({ email: "", message: "" });
     } catch (error) {
@@ -105,7 +106,7 @@ const ContactForm = () => {
     <Section id="contact" aria-labelledby="contact-heading" className="relative">
       <SectionHeading
         id="contact-heading"
-        index={7}
+        index={6}
         title={t(sectionCopy.contact.title)}
         subtitle={t(sectionCopy.contact.subtitle)}
       />
@@ -125,7 +126,7 @@ const ContactForm = () => {
             <div className="sm:col-span-2">
               <dt className="eyebrow">{t(ui.emailLabel)}</dt>
               <dd className="mt-1">
-                <a href={`mailto:${site.email}`} className="tap leading-relaxed text-accent-soft hover:opacity-80">
+                <a href={`mailto:${site.email}`} data-click="email" className="tap leading-relaxed text-accent-soft hover:opacity-80">
                   {site.email}
                 </a>
               </dd>
@@ -142,9 +143,8 @@ const ContactForm = () => {
           <h3 className="title-font mb-1 text-xl font-medium text-heading">{t(ui.contactTitle)}</h3>
           <p className="mb-4 text-sm">{t(ui.contactBlurb)}</p>
 
-          <div aria-hidden="true" className="sr-only">
-            <label htmlFor={TRAP_FIELD}>Website</label>
-            <input type="text" id={TRAP_FIELD} name={TRAP_FIELD} tabIndex={-1} autoComplete="off" />
+          <div aria-hidden="true" className="hidden">
+            <input type="text" name={TRAP_FIELD} tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" />
           </div>
 
           <div className="mb-4">

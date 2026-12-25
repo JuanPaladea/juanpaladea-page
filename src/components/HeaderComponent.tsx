@@ -9,7 +9,7 @@ import InternalLink from "./ui/InternalLink";
 import { ArrowRightIcon, CloseIcon, MenuIcon } from "./ui/icons";
 
 // Sections outside the menu count too, so leaving one clears its highlight.
-const anchors = ["#home", "#how", ...navLinks.map(({ href }) => href), "#certifications", "#contact"];
+const anchors = ["#home", ...navLinks.map(({ href }) => href), "#certifications", "#contact"];
 
 /**
  * Section anchors only resolve on the home page, so project pages get a

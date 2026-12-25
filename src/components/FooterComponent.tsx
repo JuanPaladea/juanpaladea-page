@@ -21,6 +21,7 @@ const FooterComponent = () => {
         <span className="inline-flex gap-4 sm:ml-auto [@media(pointer:coarse)]:gap-1">
           <a
             href={site.github}
+            data-click="github"
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${site.name}, GitHub`}
@@ -30,6 +31,7 @@ const FooterComponent = () => {
           </a>
           <a
             href={site.linkedin}
+            data-click="linkedin"
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${site.name}, LinkedIn`}

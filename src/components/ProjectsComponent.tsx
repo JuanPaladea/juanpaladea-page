@@ -1,6 +1,7 @@
 import { projects } from "../data/projects";
 import { sectionCopy } from "../data/site";
 import { ui } from "../data/ui";
+import { shotSet } from "../images";
 import { usePreferences } from "../preferences/context";
 import { projectPath } from "../router";
 import ProjectCover from "./motion/ProjectCover";
@@ -50,6 +51,8 @@ const ProjectsComponent = () => {
                       project.featured ? "lg:static lg:order-first lg:opacity-100" : ""
                     }`}
                     src={project.image}
+                    srcSet={shotSet(project.image)}
+                    sizes={project.featured ? "(min-width: 1024px) 45vw, 95vw" : "(min-width: 768px) 45vw, 95vw"}
                     alt=""
                     width={project.imageWidth}
                     height={project.imageHeight}
@@ -109,6 +112,7 @@ const ProjectsComponent = () => {
                     </InternalLink>
                     <a
                       href={project.demo}
+                      data-click={`demo-${project.id}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={footerLink}
@@ -120,6 +124,7 @@ const ProjectsComponent = () => {
                     {project.repo && (
                       <a
                         href={project.repo}
+                        data-click={`codigo-${project.id}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className={footerLink}

@@ -5,6 +5,43 @@ junto con el sitio y los CVs. El perfil principal está en inglés y tiene una v
 
 **Última revisión:** 2026-12-20, comparado contra el perfil publicado.
 
+## Pendiente de publicar
+
+Preparado el 2026-12-25 y todavía **no** publicado: lo de abajo sigue mostrando lo que está en el
+perfil. Al publicarlo, pasar cada texto a su sección y borrar este apartado.
+
+**Acerca de, párrafo de Chatty**
+
+- ES: En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, trabajo en Customer
+  Success. Parto de lo que le duele a cada cliente en su atención: mensajes sin responder, consultas
+  que se enfrían, ventas que nadie sigue. Con eso armo la solución para que venda mejor. Puede ser
+  organizar al equipo, ordenar el CRM, automatizar seguimientos o sumar un agente de IA, y no
+  siempre hace falta IA.
+- EN: At Chatty, a CRM and automation platform on top of WhatsApp, I work in Customer Success. I
+  start from what hurts in each client's customer service: messages nobody answers, enquiries that
+  go cold, sales nobody follows up. From there I build the solution that helps them sell better. It
+  can be organising the team, setting up the CRM, automating follow-ups or adding an AI agent, and
+  it does not always need AI.
+
+**Experiencia, Customer Success en Chatty**
+
+- ES: Busco soluciones a los dolores de los clientes en su atención por WhatsApp, para que atiendan
+  y vendan mejor.
+  • Relevo cómo atiende y vende cada empresa, y dónde pierde consultas.
+  • Según el caso, organizo al equipo, ordeno el CRM y sus embudos, automatizo la atención y los
+  seguimientos, o diseño un agente de IA.
+  • Llevo la implementación de punta a punta y acompaño la operación diaria.
+  • Audito conversaciones y armo métricas a medida, y convierto lo que muestran en cambios concretos.
+  • Pruebo el producto, reporto errores al equipo técnico y escribo documentación de uso.
+- EN: I look for solutions to what hurts in clients' WhatsApp customer service, so they serve and
+  sell better.
+  • Find out how each company serves and sells, and where it loses enquiries.
+  • Depending on the case, organise the team, set up the CRM and its funnels, automate service and
+  follow-ups, or design an AI agent.
+  • Run the implementation end to end and support day-to-day operation.
+  • Audit conversations and set up custom metrics, then turn what they show into concrete changes.
+  • Test the product, report bugs to the engineering team and write user documentation.
+
 ## Titular
 
 - ES: Desarrollador Full-stack | APIs, automatizaciones y agentes de IA | Creador de Vialo

@@ -2,7 +2,8 @@
  * Every animation on the site lives here. Nothing below is required to read
  * the page: the base styles are the finished state, keyframes only start from
  * somewhere else, and the block at the end of this file switches them off for
- * visitors who ask for reduced motion.
+ * visitors who ask for reduced motion. Whatever waits hidden for a scroll
+ * needs `.js` on <html>, set in index.html, so it also shows without JavaScript.
  */
 :root {
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -88,13 +89,12 @@
 /* ---------- Scroll reveal ---------- */
 
 .rule-draw {
-  transform: scaleX(0);
   transform-origin: left;
   transition: transform 800ms var(--ease-out);
 }
 
-[data-inview="true"] .rule-draw {
-  transform: none;
+.js [data-inview="false"] .rule-draw {
+  transform: scaleX(0);
 }
 
 .heading-mask {
@@ -106,17 +106,14 @@
 
 .heading-mask > * {
   display: block;
-  transform: translateY(110%);
   transition: transform 600ms var(--ease-out) 40ms;
 }
 
-[data-inview="true"] .heading-mask > * {
-  transform: none;
+.js [data-inview="false"] .heading-mask > * {
+  transform: translateY(110%);
 }
 
 [data-stagger] > * {
-  opacity: 0;
-  transform: translateY(18px);
   transition: opacity 450ms ease, transform 500ms var(--ease-out);
   transition-delay: calc(var(--i, 0) * 60ms + 60ms);
 }
@@ -127,9 +124,9 @@
 [data-stagger] > :nth-child(5) { --i: 4; }
 [data-stagger] > :nth-child(6) { --i: 5; }
 
-[data-inview="true"] [data-stagger] > * {
-  opacity: 1;
-  transform: none;
+.js [data-inview="false"] [data-stagger] > * {
+  opacity: 0;
+  transform: translateY(18px);
 }
 
 /* ---------- Header ---------- */
@@ -173,16 +170,17 @@
 }
 
 .pl-node .pl-in {
-  opacity: 0;
-  transform: translateY(6px);
   transform-box: fill-box;
   transition: opacity 400ms ease, transform 500ms var(--ease-out);
 }
 
 .pl-node[data-on="true"] .pl-in {
-  opacity: 1;
-  transform: none;
   transition-delay: var(--delay, 0ms);
+}
+
+.js .pl-node[data-on="false"] .pl-in {
+  opacity: 0;
+  transform: translateY(6px);
 }
 
 .pl-trail {
@@ -199,35 +197,6 @@
 [data-reached="true"] > .timeline-dot {
   background: rgb(var(--color-accent-soft));
   transform: scale(1.25);
-}
-
-/* ---------- Marquee ---------- */
-
-.marquee {
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-}
-
-.marquee-track {
-  display: flex;
-  gap: 0.75rem;
-  width: max-content;
-  animation: marquee var(--duration, 44s) linear infinite;
-}
-
-.marquee[data-reverse="true"] .marquee-track {
-  animation-direction: reverse;
-}
-
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(calc(-50% - 0.375rem));
-  }
 }
 
 /* ---------- Project cards ---------- */
@@ -538,11 +507,18 @@
 @media (prefers-reduced-motion: reduce) {
   .kinetic-char,
   .enter,
-  .marquee-track,
   .pulse-dot::after,
   .cover *,
   .ecg-trace {
     animation: none !important;
+  }
+
+  .js [data-stagger] > *,
+  .js .heading-mask > *,
+  .js .pl-node .pl-in,
+  .js .rule-draw {
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   .ecg-trace {

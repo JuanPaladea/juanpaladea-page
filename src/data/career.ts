@@ -35,8 +35,8 @@ export const career: CareerEntry[] = [
       es: "Chatty, plataforma de CRM y automatizaciones sobre WhatsApp",
     },
     description: {
-      en: "I run implementations end to end, from learning how a client sells to day-to-day operation. I design the AI agents, service flows, follow-ups and funnels each company uses to serve and sell over WhatsApp, audit conversations and set up the metrics that turn into concrete changes.",
-      es: "Llevo implementaciones de punta a punta, desde relevar cómo vende el cliente hasta la operación diaria. Diseño los agentes de IA, flujos de atención, seguimientos y embudos con los que cada empresa atiende y vende por WhatsApp, audito conversaciones y armo las métricas que se convierten en cambios concretos.",
+      en: "I find what hurts in each client's WhatsApp customer service and build the solution, so they serve and sell better. Depending on the case, that means organising the team, setting up the CRM and its funnel, automating follow-ups or designing an AI agent. I run the implementation end to end, audit conversations and set up the metrics that turn into concrete changes.",
+      es: "Busco qué le duele a cada cliente en su atención por WhatsApp y armo la solución, para que atienda y venda mejor. Según el caso, es organizar al equipo, ordenar el CRM y su embudo, automatizar seguimientos o diseñar un agente de IA. Llevo la implementación de punta a punta, audito conversaciones y armo las métricas que se convierten en cambios concretos.",
     },
   },
   {

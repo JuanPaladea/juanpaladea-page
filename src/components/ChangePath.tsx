@@ -1,10 +1,7 @@
 import { useEffect, useRef } from "react";
 import { pipelineLabels, pipelineSteps } from "../data/pipeline";
-import { sectionCopy } from "../data/site";
 import { useInView } from "../hooks/useInView";
 import { usePreferences } from "../preferences/context";
-import Section from "./ui/Section";
-import SectionHeading from "./ui/SectionHeading";
 
 const NODE = { width: 196, height: 92 };
 /*
@@ -35,10 +32,10 @@ const STAGGER_MS = 160;
 /**
  * The path of one change in Vialo, from the interface to the history.
  * The diagram and the steps are always complete and in normal flow: the only
- * motion is a one-off reveal when the section scrolls into view, so the
- * section never takes the scroll over.
+ * motion is a one-off reveal when it scrolls into view, so it never takes the
+ * scroll over.
  */
-const PipelineComponent = () => {
+const ChangePath = () => {
   const { t } = usePreferences();
   const { ref, isInView } = useInView<HTMLDivElement>();
   const trailRef = useRef<SVGPathElement>(null);
@@ -53,19 +50,11 @@ const PipelineComponent = () => {
   }, [isInView]);
 
   return (
-    <Section id="how" aria-labelledby="how-heading">
-      <SectionHeading
-        id="how-heading"
-        index={4}
-        title={t(sectionCopy.how.title)}
-        subtitle={t(sectionCopy.how.subtitle)}
-      />
-
       <div
         ref={ref}
-        className="container mx-auto grid gap-10 px-5 py-8 sm:py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,21rem)] lg:items-center lg:gap-16"
+        className="mt-6 grid gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,18rem)] md:items-center"
       >
-        <ol className="order-last space-y-6 lg:order-first">
+        <ol className="order-last space-y-6 md:order-first">
           {pipelineSteps.map((item, index) => (
             <li key={item.id} className="flex max-w-prose gap-4">
               <span aria-hidden="true" className="eyebrow mt-1.5 shrink-0 text-accent-soft">
@@ -95,7 +84,6 @@ const PipelineComponent = () => {
           ))}
         </svg>
       </div>
-    </Section>
   );
 };
 
@@ -188,4 +176,4 @@ const Node = ({ id, tag, index, on }: NodeProps) => {
   );
 };
 
-export default PipelineComponent;
+export default ChangePath;

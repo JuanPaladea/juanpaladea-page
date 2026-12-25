@@ -55,6 +55,11 @@
     scroll-behavior: smooth;
   }
 
+  /* The HTML of "/" is in English. Hidden until it is redrawn for a visitor who prefers Spanish. */
+  .swap-lang #root {
+    visibility: hidden;
+  }
+
   body {
     @apply bg-page text-body antialiased;
     transition: background-color 200ms ease, color 200ms ease;
