@@ -3,21 +3,8 @@
 Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
 junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
-**Última revisión:** 2026-12-25: se publicaron los dos textos de Chatty, en español e inglés. El resto
-se comparó contra el perfil el 2026-12-20.
-
-## Pendiente de publicar
-
-Preparado el 2026-12-25: el cargo de Chatty pasa de "Customer Success" a "Especialista en
-Implementación". El resto de este archivo sigue mostrando lo publicado; al publicar esto, pasar los
-cambios a cada sección y borrar esta. El titular no cambia.
-
-- **Cargo en Experiencia (ES):** Especialista en Implementación
-- **Cargo en Experiencia (EN):** Implementation Specialist
-- **Acerca de (ES), primera oración del párrafo de Chatty:** En Chatty, una plataforma de CRM y
-  automatizaciones sobre WhatsApp, soy especialista en implementación en el equipo de Customer Success.
-- **Acerca de (EN), primera oración del párrafo de Chatty:** At Chatty, a WhatsApp CRM and automation
-  platform, I am an implementation specialist on the Customer Success team.
+**Última revisión:** 2026-12-25: se publicaron los textos y el cargo nuevo de Chatty, en español e
+inglés. El resto se comparó contra el perfil el 2026-12-20.
 
 ## Titular
 
@@ -36,8 +23,8 @@ administrativo. De esa función nació Vialo, la plataforma de gestión para lab
 investigación que construí: muestras, equipos, insumos, temperaturas, servicios, presupuesto y
 documentos en un solo lugar.
 
-En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, trabajo en Customer Success.
-Parto de lo que le duele a cada cliente en su atención: mensajes sin responder, consultas que se
+En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, soy especialista en implementación
+en el equipo de Customer Success. Parto de lo que le duele a cada cliente en su atención: mensajes sin responder, consultas que se
 enfrían, ventas que nadie sigue. Con eso armo la solución para que venda mejor. Puede ser organizar
 al equipo, ordenar el CRM, automatizar seguimientos o sumar un agente de IA, y no siempre hace falta
 IA.
@@ -55,7 +42,7 @@ Trabajo en español e inglés (C2).
 
 - **Desarrollador de Software**, autónomo, remoto, dic 2022 — presente. Productos web de punta a
   punta; nombra Vialo, Libelulis y En una nota.
-- **Customer Success**, Chatty, oct 2025 — presente. Abre con las soluciones a los dolores de los
+- **Especialista en Implementación** (EN: Implementation Specialist), Chatty, oct 2025 — presente. Abre con las soluciones a los dolores de los
   clientes en su atención por WhatsApp, para que atiendan y vendan mejor. Sigue con el relevamiento,
   los medios según el caso (equipo, CRM y embudos, automatizaciones, agente de IA), implementación,
   auditorías y métricas, pruebas del producto y documentación.
