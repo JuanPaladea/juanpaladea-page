@@ -4,7 +4,8 @@ Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y
 junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
 **Última revisión:** 2026-12-25: se publicaron los textos y el cargo nuevo de Chatty, en español e
-inglés. El resto se comparó contra el perfil el 2026-12-20.
+inglés, y se sumaron los enlaces a las webs de Chatty y del programa de la UTN en Experiencia. El
+resto se comparó contra el perfil el 2026-12-20.
 
 ## Titular
 
@@ -80,6 +81,14 @@ Aires: I came to software from a hospital, and that shapes how I build it.
   formulario las exige; en el sitio y los CVs va sin fecha.
 - **Escribanía Pradelli**: escribanía contratada por el Banco de la Nación Argentina y el Banco
   Provincia para la gestión de créditos hipotecarios.
+
+### Enlaces en Experiencia
+
+Van como contenido multimedia de cada puesto y se ven igual en los dos idiomas.
+
+- **IMIPP**: la web del instituto.
+- **Chatty**: https://letschatty.com/ (sin `www`: con `www` LinkedIn no cargó la vista previa).
+- **UTN**: https://sceu.frba.utn.edu.ar/cursos/curso/programa-ejecutivo-presencial-de-inteligencia-artificial
 
 ## Formación
 
