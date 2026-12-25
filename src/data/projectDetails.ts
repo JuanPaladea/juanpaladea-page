@@ -47,11 +47,11 @@ export const projectDetails: Record<string, ProjectDetail> = {
     context: {
       en: [
         "Vialo comes from my role as staff at IMIPP, a pediatric pathology research institute. There I look after procurement, the equipment inventory and the regulatory documentation, so the problems it solves are ones I know first hand.",
-        "Spreadsheets work until the team grows: duplicate versions, changes with no trail, expiry dates nobody catches. Vialo replaces them with one platform for samples, equipment, supplies, temperatures, services, budget, protocols and safety.",
+        "Spreadsheets work until the team grows: duplicate versions, changes with no trail, expiry dates nobody catches. Vialo replaces them with one platform for samples, equipment, supplies, temperatures, services, budget, documents, safety and the animal facility.",
       ],
       es: [
         "Vialo nace de mi función como personal del IMIPP, un instituto de investigación en patologías pediátricas. Ahí me ocupo de las compras, el inventario de equipamiento y la documentación regulatoria, así que los problemas que resuelve los conozco de primera mano.",
-        "Las planillas sirven hasta que el equipo crece: versiones duplicadas, cambios sin rastro y vencimientos que nadie ve. Vialo las reemplaza por una sola plataforma para muestras, equipos, insumos, temperaturas, servicios, presupuesto, protocolos y seguridad.",
+        "Las planillas sirven hasta que el equipo crece: versiones duplicadas, cambios sin rastro y vencimientos que nadie ve. Vialo las reemplaza por una sola plataforma para muestras, equipos, insumos, temperaturas, servicios, presupuesto, documentos, seguridad y bioterio.",
       ],
     },
     decisions: {
@@ -204,9 +204,63 @@ export const projectDetails: Record<string, ProjectDetail> = {
       ],
     },
     next: {
-      en: "The next pieces are measurements on every listing, online payment with Mercado Pago and invoicing through ARCA. Payment is the big one: it changes a flow that today ends in a conversation.",
-      es: "Lo que sigue son las medidas en cada ficha, el pago online con Mercado Pago y la facturación con ARCA. El pago es lo más grande: cambia un flujo que hoy termina en una charla.",
+      en: "The next pieces are online payment with Mercado Pago and invoicing through ARCA. Payment is the big one: it changes a flow that today ends in a conversation.",
+      es: "Lo que sigue es el pago online con Mercado Pago y la facturación con ARCA. El pago es lo más grande: cambia un flujo que hoy termina en una charla.",
     },
+    screens: [
+      {
+        src: "/img/project-libelulis-tienda.jpg",
+        width: 1280,
+        height: 720,
+        alt: {
+          en: "Libelulis catalogue: a grid of marbled totebags and pouches, each with its number, colours and price",
+          es: "Catálogo de Libelulis: grilla de totebags y tabaqueras marmoladas, cada una con su número, colores y precio",
+        },
+        caption: {
+          en: "The store: every piece has its own number, because no two are the same.",
+          es: "La tienda: cada pieza lleva su número, porque no hay dos iguales.",
+        },
+      },
+      {
+        src: "/img/project-libelulis-pieza.jpg",
+        width: 1280,
+        height: 720,
+        alt: {
+          en: "Page of a marbled totebag with its status, price, measurements and the button to add it to the cart",
+          es: "Ficha de una totebag marmolada con su estado, precio, medidas y el botón para sumarla al carrito",
+        },
+        caption: {
+          en: "A piece: its status, its measurements and a direct line to WhatsApp.",
+          es: "Una pieza: su estado, sus medidas y la consulta directa por WhatsApp.",
+        },
+      },
+      {
+        src: "/img/project-libelulis-pedidos.jpg",
+        width: 1280,
+        height: 720,
+        alt: {
+          en: "Orders screen of the panel with made-up customers: two reservations, each with the hours it has left",
+          es: "Pedidos del panel con clientes inventados: dos reservas, cada una con las horas que le quedan",
+        },
+        caption: {
+          en: "The panel, orders: each reservation shows how long it has before its pieces go back to the store. Sample data.",
+          es: "El panel, pedidos: cada reserva muestra cuánto le queda antes de que las piezas vuelvan a la tienda. Datos de ejemplo.",
+        },
+      },
+      {
+        src: "/img/project-libelulis-resumen.jpg",
+        width: 1280,
+        height: 720,
+        alt: {
+          en: "Business summary of the panel with made-up figures: sales by month and by channel",
+          es: "Resumen del negocio en el panel con cifras inventadas: ventas por mes y por canal",
+        },
+        caption: {
+          en: "The panel, summary: sales by month and by channel. Sample data.",
+          es: "El panel, resumen: ventas por mes y por canal. Datos de ejemplo.",
+        },
+      },
+    ],
   },
 
   "en-una-nota": {

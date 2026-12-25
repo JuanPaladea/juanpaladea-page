@@ -1,10 +1,12 @@
 import { createHash } from "node:crypto";
+import { pathToFileURL } from "node:url";
+import react from "@vitejs/plugin-react";
+import { build } from "vite";
 import type { Plugin } from "vite";
-import { career } from "../src/data/career";
 import { projectDetails } from "../src/data/projectDetails";
 import { projects } from "../src/data/projects";
 import type { Project } from "../src/data/projects";
-import { pageDescription, pageTitle, role, sectionCopy, site, summary } from "../src/data/site";
+import { pageDescription, pageTitle, site } from "../src/data/site";
 import { localizePath } from "../src/preferences/langPath";
 import type { Lang } from "../src/preferences/types";
 
@@ -28,8 +30,13 @@ const setMeta = (html: string, attribute: "name" | "property", key: string, valu
 const setAlternate = (html: string, hreflang: string, url: string) =>
   setAttribute(html, new RegExp(`(<link rel="alternate" hreflang="${hreflang}" href=")[^"]*(")`), url);
 
-const setNoscript = (html: string, body: string) =>
-  html.replace(/<noscript>[\s\S]*?<\/noscript>/, () => `<noscript>${body}</noscript>`);
+const EMPTY_ROOT = '<div id="root"></div>';
+
+/** The rendered page, and the address it belongs to, which main.tsx checks before picking it up. */
+const setRoot = (html: string, page: string, body: string) => {
+  if (!html.includes(EMPTY_ROOT)) throw new Error("project-pages: root element not found, cannot place the page");
+  return html.replace(EMPTY_ROOT, () => `<div id="root" data-page="${page}">${body}</div>`);
+};
 
 const CHARSET = '<meta charset="UTF-8" />';
 
@@ -66,6 +73,31 @@ const withContentSecurityPolicy = (html: string) => {
   return html.replace(CHARSET, `${CHARSET}\n    ${meta}`);
 };
 
+type RenderPage = (path: string) => string;
+
+/** Inside node_modules, so the compiled app finds React where it always does. */
+const RENDERER_DIR = "node_modules/.prerender";
+
+/** Compiles the app for Node and returns the function that writes one address as HTML. */
+const loadRenderer = async (root: string): Promise<RenderPage> => {
+  await build({
+    root,
+    configFile: false,
+    logLevel: "warn",
+    plugins: [react()],
+    build: {
+      ssr: "src/entry-server.tsx",
+      outDir: RENDERER_DIR,
+      copyPublicDir: false,
+      rollupOptions: { output: { entryFileNames: "entry-server.js" } },
+    },
+  });
+  const url = pathToFileURL(`${root}/${RENDERER_DIR}/entry-server.js`).href;
+  // The query keeps Node from reusing a renderer it loaded earlier.
+  const renderer: { renderPage: RenderPage } = await import(`${url}?t=${Date.now()}`);
+  return renderer.renderPage;
+};
+
 interface Page {
   lang: Lang;
   /** Without a language prefix: "/" or "/projects/<id>". */
@@ -74,12 +106,10 @@ interface Page {
   description: string;
   /** The share image, when the page has its own. */
   image?: { src: string; width: number; height: number; alt: string };
-  /** The page's content for readers and crawlers that do not run JavaScript. */
-  body: string;
 }
 
-/** The app shell with one page's own metadata and its no-JavaScript content. */
-const render = (shell: string, page: Page) => {
+/** The app shell with one page's own metadata and its content. */
+const render = (shell: string, page: Page, renderPage: RenderPage) => {
   const other: Lang = page.lang === "en" ? "es" : "en";
   const url = pageUrl(page.path, page.lang);
   const title = escapeHtml(page.title);
@@ -112,46 +142,11 @@ const render = (shell: string, page: Page) => {
     html = setMeta(html, "property", "og:image:alt", escapeHtml(page.image.alt));
   }
 
-  return setNoscript(html, page.body);
-};
+  // Only the home page shows the portrait.
+  if (page.path !== "/") html = html.replace(/<link\s+rel="preload"\s+as="image"[^>]*>/, "");
 
-const homeBody = (lang: Lang) => {
-  const projectItems = projects
-    .map(
-      (project) =>
-        `<li><a href="${localizePath(`/projects/${project.id}`, lang)}">${escapeHtml(project.title)}</a>: ${escapeHtml(project.description[lang])}</li>`,
-    )
-    .join("");
-  const careerItems = career
-    .filter((entry) => entry.kind === "work")
-    .map(
-      (entry) =>
-        `<li>${escapeHtml(entry.title[lang])}, ${escapeHtml(entry.organization[lang])} (${escapeHtml(entry.period[lang])})</li>`,
-    )
-    .join("");
-
-  return [
-    `<h1>${site.name}</h1>`,
-    `<p>${escapeHtml(role[lang])}</p>`,
-    `<p>${escapeHtml(summary[lang])}</p>`,
-    `<h2>${escapeHtml(sectionCopy.projects.title[lang])}</h2><ul>${projectItems}</ul>`,
-    `<h2>${escapeHtml(sectionCopy.experience.title[lang])}</h2><ul>${careerItems}</ul>`,
-    `<p><a href="mailto:${site.email}">${site.email}</a></p>`,
-  ].join("");
-};
-
-const projectBody = (project: Project, lang: Lang) => {
-  const detail = projectDetails[project.id];
-  return [
-    `<h1>${escapeHtml(project.title)}</h1>`,
-    `<p>${escapeHtml(detail.tagline[lang])}</p>`,
-    ...detail.context[lang].map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`),
-    ...detail.decisions[lang].map(
-      (decision) => `<h2>${escapeHtml(decision.title)}</h2><p>${escapeHtml(decision.body)}</p>`,
-    ),
-    `<p>${escapeHtml(detail.next[lang])}</p>`,
-    `<p><a href="${project.demo}">${escapeHtml(project.demoLabel[lang])}</a></p>`,
-  ].join("");
+  const address = localizePath(page.path, page.lang);
+  return setRoot(html, address, renderPage(address));
 };
 
 const homePage = (lang: Lang): Page => ({
@@ -159,7 +154,6 @@ const homePage = (lang: Lang): Page => ({
   path: "/",
   title: pageTitle[lang],
   description: pageDescription[lang],
-  body: homeBody(lang),
 });
 
 const projectPage = (project: Project, lang: Lang): Page => ({
@@ -173,7 +167,6 @@ const projectPage = (project: Project, lang: Lang): Page => ({
     height: project.imageHeight,
     alt: project.imageAlt[lang],
   },
-  body: projectBody(project, lang),
 });
 
 /** "/" is the shell itself; every other address gets its own index.html. */
@@ -183,29 +176,38 @@ const fileName = (page: Page) => `${localizePath(page.path, page.lang).slice(1)}
  * WhatsApp, LinkedIn and the other link previews do not run JavaScript, so a
  * shared link would show the English home page's card whatever it pointed to.
  * This writes one HTML file per address — the home page and each project, in
- * both languages — each with its own metadata, its hreflang pair and its
- * content for readers without JavaScript. The body is still the same React app.
+ * both languages — each with its own metadata, its hreflang pair and the page
+ * already rendered, so there is something to read before any script runs. React
+ * then picks that same markup up in main.tsx.
  * These files are also why the host needs no SPA rewrite, so unknown paths can
  * get a real 404.
  */
-export const projectPages = (): Plugin => ({
-  name: "project-pages",
-  apply: "build",
-  enforce: "post",
-  generateBundle(_, bundle) {
-    const shell = bundle["index.html"];
-    if (shell?.type !== "asset") return;
-    const source = withContentSecurityPolicy(String(shell.source));
+export const projectPages = (): Plugin => {
+  let root = "";
 
-    const pages = LANGS.flatMap((lang) => [
-      homePage(lang),
-      ...projects.map((project) => projectPage(project, lang)),
-    ]);
+  return {
+    name: "project-pages",
+    apply: "build",
+    enforce: "post",
+    configResolved(config) {
+      root = config.root;
+    },
+    async generateBundle(_, bundle) {
+      const shell = bundle["index.html"];
+      if (shell?.type !== "asset") return;
+      const source = withContentSecurityPolicy(String(shell.source));
+      const renderPage = await loadRenderer(root);
 
-    for (const page of pages) {
-      const html = render(source, page);
-      if (page.path === "/" && page.lang === "en") shell.source = html;
-      else this.emitFile({ type: "asset", fileName: fileName(page), source: html });
-    }
-  },
-});
+      const pages = LANGS.flatMap((lang) => [
+        homePage(lang),
+        ...projects.map((project) => projectPage(project, lang)),
+      ]);
+
+      for (const page of pages) {
+        const html = render(source, page, renderPage);
+        if (page.path === "/" && page.lang === "en") shell.source = html;
+        else this.emitFile({ type: "asset", fileName: fileName(page), source: html });
+      }
+    },
+  };
+};

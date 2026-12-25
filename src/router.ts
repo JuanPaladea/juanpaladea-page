@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { flushSync } from "react-dom";
+import { currentPath } from "./currentPath";
 import { projects } from "./data/projects";
 import { prefersReducedMotion } from "./hooks/useMediaQuery";
 import { stripLang } from "./preferences/langPath";
@@ -72,9 +73,9 @@ export const navigate = (to: string) => {
 };
 
 export const useRoute = (): Route => {
-  const [route, setRoute] = useState<Route>(() => parse(window.location.pathname));
+  const [route, setRoute] = useState<Route>(() => parse(currentPath()));
 
-  useEffect(() => onNavigation(() => setRoute(parse(window.location.pathname))), []);
+  useEffect(() => onNavigation(() => setRoute(parse(currentPath()))), []);
 
   return route;
 };

@@ -60,8 +60,8 @@ export const englishLevel: Localized<string> = {
 };
 
 export const summary: Localized<string> = {
-  en: "I came to software from a hospital. Today I build Vialo, a management platform for research laboratories born from my role as staff at IMIPP, and design AI agents on WhatsApp at Chatty.",
-  es: "Llegué al software desde un hospital. Hoy construyo Vialo, una plataforma de gestión para laboratorios de investigación que nace de mi función como personal del IMIPP, y diseño agentes de IA sobre WhatsApp en Chatty.",
+  en: "I came to software from a hospital. Today I build Vialo, a management platform for research laboratories born from my role as staff at IMIPP, and at Chatty I look for solutions to what hurts in each client's WhatsApp customer service, so they can sell better.",
+  es: "Llegué al software desde un hospital. Hoy construyo Vialo, una plataforma de gestión para laboratorios de investigación que nace de mi función como personal del IMIPP, y en Chatty busco soluciones a los dolores de cada cliente en su atención por WhatsApp, para que venda mejor.",
 };
 
 export const navLinks: { href: string; label: Localized<string> }[] = [
@@ -79,13 +79,6 @@ export const sectionCopy = {
     subtitle: {
       en: "From the hospital to the code",
       es: "Del hospital al código",
-    },
-  },
-  how: {
-    title: { en: "Where the rules live", es: "Dónde viven las reglas" },
-    subtitle: {
-      en: "The path of one change in Vialo, the platform born from my role as staff at IMIPP",
-      es: "El recorrido de un cambio en Vialo, la plataforma que nace de mi función como personal del IMIPP",
     },
   },
   experience: {
@@ -111,10 +104,6 @@ export const sectionCopy = {
   },
   certifications: {
     title: { en: "Certifications", es: "Certificaciones" },
-    subtitle: {
-      en: "Where the fundamentals come from",
-      es: "De dónde vienen los fundamentos",
-    },
   },
   contact: {
     title: { en: "Contact", es: "Contacto" },
@@ -123,7 +112,7 @@ export const sectionCopy = {
       es: "Hablemos",
     },
   },
-} satisfies Record<string, { title: Localized<string>; subtitle: Localized<string> }>;
+} satisfies Record<string, { title: Localized<string>; subtitle?: Localized<string> }>;
 
 export const aboutLead: Localized<string> = {
   en: "I know the work I model because I did it before I programmed it.",
@@ -144,8 +133,8 @@ export const aboutMe: Localized<string>[] = [
     es: "Empecé a programar en 2021 y desarrollo profesionalmente desde 2022. Cursé dos años de Ciencias de la Computación en la UBA, completé CS50x de Harvard y un curso de programación backend. Todo lo que aprendí terminó en proyectos publicados, no en repositorios olvidados.",
   },
   {
-    en: "I also work in Customer Success at Chatty, a WhatsApp CRM and automation platform. I take clients through implementation, design the AI agents and automations that answer their customers, and set up the metrics they steer their sales by. It is the part I like most: sitting between what a product can do and what someone needs it to do.",
-    es: "También trabajo en Customer Success en Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp. Acompaño a los clientes en la implementación, diseño los agentes de IA y las automatizaciones que responden a sus consumidores, y armo las métricas con las que dirigen sus ventas. Es la parte que más me gusta: estar entre lo que un producto puede hacer y lo que alguien necesita que haga.",
+    en: "I also work in Customer Success at Chatty, a WhatsApp CRM and automation platform. I start from what hurts in each client's WhatsApp service: messages nobody answers, enquiries that go cold, sales nobody follows up. The solution can be a better-organised team, a CRM with its funnel, an automation or an AI agent, and it does not always need AI. It is the part I like most: sitting between what a product can do and what someone needs it to do.",
+    es: "También trabajo en Customer Success en Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp. Parto de lo que le duele a cada cliente en su atención por WhatsApp: mensajes sin responder, consultas que se enfrían, ventas que nadie sigue. La solución puede ser organizar mejor al equipo, un CRM con su embudo, una automatización o un agente de IA, y no siempre hace falta IA. Es la parte que más me gusta: estar entre lo que un producto puede hacer y lo que alguien necesita que haga.",
   },
 ];
 
@@ -178,7 +167,7 @@ export const aboutStats: AboutStat[] = [
     label: { en: "products live", es: "productos en vivo" },
   },
   {
-    value: 8,
+    value: 9,
     label: {
       en: "Vialo modules sharing permissions and history",
       es: "módulos de Vialo con permisos e historial en común",

@@ -45,17 +45,17 @@ export const projects: Project[] = [
     category: { en: "Platform", es: "Plataforma" },
     title: "Vialo",
     description: {
-      en: "A management platform for research laboratories, born from my role as staff at IMIPP. It brings samples, equipment, supplies, temperatures and protocols together, with permissions by role and a record of every change.",
-      es: "Una plataforma de gestión para laboratorios de investigación, nacida de mi función como personal del IMIPP. Reúne muestras, equipos, insumos, temperaturas y protocolos, con permisos por rol y el registro de cada cambio.",
+      en: "A management platform for research laboratories, born from my role as staff at IMIPP. It brings samples, equipment, supplies, temperatures and documents together, with permissions by role and a record of every change.",
+      es: "Una plataforma de gestión para laboratorios de investigación, nacida de mi función como personal del IMIPP. Reúne muestras, equipos, insumos, temperaturas y documentos, con permisos por rol y el registro de cada cambio.",
     },
     highlights: {
       en: [
-        "Eight modules sharing users, permissions and history",
+        "Nine modules sharing users, permissions and history",
         "Each laboratory isolated with row-level security",
         "Connects to AI assistants through MCP",
       ],
       es: [
-        "Ocho módulos con usuarios, permisos e historial en común",
+        "Nueve módulos con usuarios, permisos e historial en común",
         "Cada laboratorio aislado con seguridad por filas",
         "Se conecta a asistentes de IA por MCP",
       ],

@@ -8,6 +8,7 @@ import {
   summary,
 } from "../data/site";
 import { ui } from "../data/ui";
+import { PORTRAIT_SET, PORTRAIT_SIZES } from "../images";
 import { usePreferences } from "../preferences/context";
 import KineticName from "./motion/KineticName";
 import RotatingWord from "./motion/RotatingWord";
@@ -20,9 +21,6 @@ const socials = [
 ];
 
 const entrance = (ms: number) => ({ "--delay": `${ms}ms` }) as React.CSSProperties;
-
-/** Has to match the preload in index.html, or the browser fetches the portrait twice. */
-const PORTRAIT_SIZES = "(min-width: 1280px) 28rem, (min-width: 1024px) 24rem, 6rem";
 
 /** A row of the text: full width on a phone, the left column from lg up. */
 const row = "col-span-2 lg:col-span-1 lg:col-start-1";
@@ -46,8 +44,8 @@ const HeroComponent = () => {
         <img
           className="block h-auto w-[4.5rem] rounded-xl object-cover shadow-lg ring-1 ring-line sm:w-24 lg:col-start-2 lg:row-span-6 lg:row-start-1 lg:w-full lg:rounded-2xl lg:shadow-2xl"
           alt={`${t(ui.portraitOf)} ${site.name}`}
-          src="/img/portrait-1024.jpeg"
-          srcSet="/img/portrait-640.jpeg 575w, /img/portrait-1024.jpeg 919w"
+          src="/img/portrait-919.webp"
+          srcSet={PORTRAIT_SET}
           sizes={PORTRAIT_SIZES}
           width={919}
           height={930}
@@ -92,11 +90,11 @@ const HeroComponent = () => {
             {t(ui.viewProjects)}
             <GridIcon className="h-4 w-4" />
           </a>
-          <a href="#contact" className={ghost}>
+          <a href="#contact" data-click="contactame" className={ghost}>
             {t(ui.getInTouch)}
             <ArrowRightIcon className="h-4 w-4" />
           </a>
-          <a href={cvUrl[lang]} target="_blank" rel="noopener noreferrer" download className={ghost}>
+          <a href={cvUrl[lang]} data-click={`cv-${lang}`} target="_blank" rel="noopener noreferrer" download className={ghost}>
             {t(ui.downloadCv)}
             <DocumentIcon className="h-4 w-4" />
           </a>
@@ -107,6 +105,7 @@ const HeroComponent = () => {
             <li key={label}>
               <a
                 href={href}
+                data-click={label.toLowerCase()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tap gap-2 text-sm text-body transition-colors hover:text-heading"

@@ -8,6 +8,11 @@ export interface PipelineStep {
   body: Localized<string>;
 }
 
+export const pipelineTitle: Localized<string> = {
+  en: "The path of one change",
+  es: "El recorrido de un cambio",
+};
+
 export const pipelineSteps: PipelineStep[] = [
   {
     id: "change",

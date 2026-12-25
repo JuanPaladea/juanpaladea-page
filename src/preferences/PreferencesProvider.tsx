@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
+import { currentPath } from "../currentPath";
 import { onNavigation, replacePath } from "../router";
 import { PreferencesContext } from "./context";
 import { langFromPath, localizePath } from "./langPath";
@@ -7,14 +8,19 @@ import { read, write } from "./storage";
 import type { Lang, Localized, Theme } from "./types";
 import { LANG_STORAGE_KEY, THEME_STORAGE_KEY, isTheme } from "./types";
 
-const detectTheme = (): Theme =>
-  read(THEME_STORAGE_KEY, isTheme) ??
-  (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+/** No markup may depend on the theme: the HTML written by the build cannot know it. */
+const detectTheme = (): Theme => {
+  if (typeof window === "undefined") return "light";
+  return (
+    read(THEME_STORAGE_KEY, isTheme) ??
+    (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+  );
+};
 
 /** The page colour of each theme, as index.html declares it. */
 const THEME_COLOR: Record<Theme, string> = { light: "#fafaf7", dark: "#0a0e14" };
 
-const currentLang =(): Lang => langFromPath(window.location.pathname);
+const currentLang = (): Lang => langFromPath(currentPath());
 
 const PreferencesProvider = ({ children }: { children: ReactNode }) => {
   const [theme, setTheme] = useState<Theme>(detectTheme);
