@@ -3,44 +3,21 @@
 Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
 junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
-**Última revisión:** 2026-12-20, comparado contra el perfil publicado.
+**Última revisión:** 2026-12-25: se publicaron los dos textos de Chatty, en español e inglés. El resto
+se comparó contra el perfil el 2026-12-20.
 
 ## Pendiente de publicar
 
-Preparado el 2026-12-25 y todavía **no** publicado: lo de abajo sigue mostrando lo que está en el
-perfil. Al publicarlo, pasar cada texto a su sección y borrar este apartado.
+Preparado el 2026-12-25: el cargo de Chatty pasa de "Customer Success" a "Especialista en
+Implementación". El resto de este archivo sigue mostrando lo publicado; al publicar esto, pasar los
+cambios a cada sección y borrar esta. El titular no cambia.
 
-**Acerca de, párrafo de Chatty**
-
-- ES: En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, trabajo en Customer
-  Success. Parto de lo que le duele a cada cliente en su atención: mensajes sin responder, consultas
-  que se enfrían, ventas que nadie sigue. Con eso armo la solución para que venda mejor. Puede ser
-  organizar al equipo, ordenar el CRM, automatizar seguimientos o sumar un agente de IA, y no
-  siempre hace falta IA.
-- EN: At Chatty, a CRM and automation platform on top of WhatsApp, I work in Customer Success. I
-  start from what hurts in each client's customer service: messages nobody answers, enquiries that
-  go cold, sales nobody follows up. From there I build the solution that helps them sell better. It
-  can be organising the team, setting up the CRM, automating follow-ups or adding an AI agent, and
-  it does not always need AI.
-
-**Experiencia, Customer Success en Chatty**
-
-- ES: Busco soluciones a los dolores de los clientes en su atención por WhatsApp, para que atiendan
-  y vendan mejor.
-  • Relevo cómo atiende y vende cada empresa, y dónde pierde consultas.
-  • Según el caso, organizo al equipo, ordeno el CRM y sus embudos, automatizo la atención y los
-  seguimientos, o diseño un agente de IA.
-  • Llevo la implementación de punta a punta y acompaño la operación diaria.
-  • Audito conversaciones y armo métricas a medida, y convierto lo que muestran en cambios concretos.
-  • Pruebo el producto, reporto errores al equipo técnico y escribo documentación de uso.
-- EN: I look for solutions to what hurts in clients' WhatsApp customer service, so they serve and
-  sell better.
-  • Find out how each company serves and sells, and where it loses enquiries.
-  • Depending on the case, organise the team, set up the CRM and its funnels, automate service and
-  follow-ups, or design an AI agent.
-  • Run the implementation end to end and support day-to-day operation.
-  • Audit conversations and set up custom metrics, then turn what they show into concrete changes.
-  • Test the product, report bugs to the engineering team and write user documentation.
+- **Cargo en Experiencia (ES):** Especialista en Implementación
+- **Cargo en Experiencia (EN):** Implementation Specialist
+- **Acerca de (ES), primera oración del párrafo de Chatty:** En Chatty, una plataforma de CRM y
+  automatizaciones sobre WhatsApp, soy especialista en implementación en el equipo de Customer Success.
+- **Acerca de (EN), primera oración del párrafo de Chatty:** At Chatty, a WhatsApp CRM and automation
+  platform, I am an implementation specialist on the Customer Success team.
 
 ## Titular
 
@@ -60,8 +37,10 @@ investigación que construí: muestras, equipos, insumos, temperaturas, servicio
 documentos en un solo lugar.
 
 En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, trabajo en Customer Success.
-Implemento la plataforma con cada cliente y diseño los agentes de IA, flujos de atención,
-seguimientos y métricas con los que atienden y venden.
+Parto de lo que le duele a cada cliente en su atención: mensajes sin responder, consultas que se
+enfrían, ventas que nadie sigue. Con eso armo la solución para que venda mejor. Puede ser organizar
+al equipo, ordenar el CRM, automatizar seguimientos o sumar un agente de IA, y no siempre hace falta
+IA.
 
 También fui ayudante en el Programa Ejecutivo Presencial de Inteligencia Artificial de la UTN
 Buenos Aires, donde cada participante aplica IA a un proyecto real de su trabajo.
@@ -76,8 +55,10 @@ Trabajo en español e inglés (C2).
 
 - **Desarrollador de Software**, autónomo, remoto, dic 2022 — presente. Productos web de punta a
   punta; nombra Vialo, Libelulis y En una nota.
-- **Customer Success**, Chatty, oct 2025 — presente. Implementaciones, agentes de IA, flujos,
-  seguimientos, embudos, auditorías y métricas, pruebas del producto y documentación.
+- **Customer Success**, Chatty, oct 2025 — presente. Abre con las soluciones a los dolores de los
+  clientes en su atención por WhatsApp, para que atiendan y vendan mejor. Sigue con el relevamiento,
+  los medios según el caso (equipo, CRM y embudos, automatizaciones, agente de IA), implementación,
+  auditorías y métricas, pruebas del producto y documentación.
 - **Administración y sistemas**, IMIPP, feb 2021 — presente. Facturación, compras, presupuesto y
   rendiciones, automatizaciones con Node.js y Claude, documentación regulatoria, inventario,
   sistemas y el sitio del instituto. Termina en "De esta función nació Vialo".

@@ -29,7 +29,7 @@ export const career: CareerEntry[] = [
     kind: "work",
     period: { en: "Oct 2025 — Present", es: "Oct 2025 — Presente" },
     current: true,
-    title: { en: "Customer Success", es: "Customer Success" },
+    title: { en: "Implementation Specialist", es: "Especialista en Implementación" },
     organization: {
       en: "Chatty, WhatsApp CRM and automation platform",
       es: "Chatty, plataforma de CRM y automatizaciones sobre WhatsApp",

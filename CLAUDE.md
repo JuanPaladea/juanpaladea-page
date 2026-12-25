@@ -27,7 +27,8 @@ solo después de que Juan apruebe ese cambio puntual.
 
 ### Experiencia actual
 
-- **Customer Success en Chatty** (oct 2025 — presente): CRM y automatizaciones sobre WhatsApp.
+- **Especialista en Implementación en Chatty** (Implementation Specialist, oct 2025 — presente), en el
+  equipo de Customer Success: CRM y automatizaciones sobre WhatsApp.
   **El trabajo es encontrar soluciones para los dolores de los clientes en su atención por WhatsApp
   y mejorar sus ventas.** Puede ser organización, CRM o automatizaciones, con agentes de IA o sin
   ellos: la IA es un medio posible, nunca el titular. Lo pidió Juan expresamente.
@@ -88,7 +89,7 @@ las actuales salen de una copia local con clientes y cifras inventados.
 - **La portada va corta.** Habilidades muestra solo las herramientas detrás de los proyectos (la
   lista completa está en el CV), las certificaciones van en una línea cada una, y el recorrido de un
   cambio vive en la página de Vialo. Lo pidió Juan expresamente.
-- En Experiencia y en los CVs, el rol de desarrollador va antes que Customer Success.
+- En Experiencia y en los CVs, el rol de desarrollador va antes que el de Chatty.
 - **Un solo borde izquierdo.** Nada de columnas centradas en la página ni subtítulos alineados a
   la derecha: todo arranca alineado con los títulos de sección. Lo pidió Juan expresamente.
 - Colores solo con los tokens semánticos de `src/index.css`, en tema claro y oscuro.
