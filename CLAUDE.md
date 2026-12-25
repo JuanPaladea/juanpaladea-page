@@ -72,6 +72,12 @@ las actuales salen de una copia local con clientes y cifras inventados.
 
 ## Reglas de contenido
 
+- **El protagonismo es del trabajo administrativo en el IMIPP, con la solución que Juan armó para
+  hacerlo, y del trabajo en Chatty.** Vialo es una consecuencia de eso y su prueba: nunca es lo
+  primero que se menciona. Lo pidió Juan expresamente (2026-12-25).
+- La solución del IMIPP (Node.js y Claude) completa rendiciones, calcula la estadística mensual,
+  registra servicios, mantiene el presupuesto y deja correos en borrador, y Juan revisa todo. No se
+  publican nombres, cuentas, montos ni sistemas internos del instituto.
 - Verificar cada dato contra el repo o el sitio en vivo antes de publicarlo. Los proyectos
   cambian rápido: "En una nota" e IMIPP quedaron mal descriptos por no releerlos.
 - Las cifras que dependen del calendario se calculan (`yearsSince` en `src/data/site.ts`).
@@ -84,12 +90,12 @@ las actuales salen de una copia local con clientes y cifras inventados.
 
 ## Diseño
 
-- **Orden de la portada:** hero, Proyectos, Sobre mí, Experiencia, Habilidades,
-  Certificaciones y Contacto. Los proyectos van primero porque son la prueba.
+- **Orden de la portada:** hero, Sobre mí, Experiencia, Proyectos, Habilidades, Certificaciones y
+  Contacto. Primero el trabajo, después los proyectos que lo prueban.
 - **La portada va corta.** Habilidades muestra solo las herramientas detrás de los proyectos (la
   lista completa está en el CV), las certificaciones van en una línea cada una, y el recorrido de un
   cambio vive en la página de Vialo. Lo pidió Juan expresamente.
-- En Experiencia y en los CVs, el rol de desarrollador va antes que el de Chatty.
+- En Experiencia y en los CVs, el orden es IMIPP, Chatty, desarrollador independiente y UTN.
 - **Un solo borde izquierdo.** Nada de columnas centradas en la página ni subtítulos alineados a
   la derecha: todo arranca alineado con los títulos de sección. Lo pidió Juan expresamente.
 - Colores solo con los tokens semánticos de `src/index.css`, en tema claro y oscuro.

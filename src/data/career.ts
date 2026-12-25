@@ -13,15 +13,18 @@ export interface CareerEntry {
 
 export const career: CareerEntry[] = [
   {
-    id: "self-employed",
+    id: "imipp",
     kind: "work",
-    period: { en: "Dec 2022 — Present", es: "Dic 2022 — Presente" },
+    period: { en: "Feb 2021 — Present", es: "Feb 2021 — Presente" },
     current: true,
-    title: { en: "Software Developer", es: "Desarrollador de Software" },
-    organization: { en: "Self-employed", es: "Independiente" },
+    title: { en: "Administration & IT", es: "Administración y sistemas" },
+    organization: {
+      en: "Multidisciplinary Institute for Research in Pediatric Pathologies (IMIPP)",
+      es: "Instituto Multidisciplinario de Investigaciones en Patologías Pediátricas (IMIPP)",
+    },
     description: {
-      en: "I design and ship web products end to end: database schema, APIs in Node.js and TypeScript, React and Next.js interfaces, and deployment. The rules that matter live in PostgreSQL: row-level security, triggers and transactional functions. Every project on this page is live.",
-      es: "Diseño y publico productos web de punta a punta: esquema de base de datos, APIs en Node.js y TypeScript, interfaces en React y Next.js, y despliegue. Las reglas que importan viven en PostgreSQL: seguridad por filas, triggers y funciones transaccionales. Todos los proyectos de esta página están en vivo.",
+      en: "I manage procurement, payments, budgets and expense reporting, and invoice diagnostic, genomic and educational services. I built my own solution with Node.js and Claude that fills in expense reports from the invoices, calculates the monthly statistics, records the services and keeps the budget up to date. I also maintain the regulatory and bioethics records, the equipment inventory and the IT infrastructure, and built the institute's website. Vialo was born from this role.",
+      es: "Gestiono compras, pagos, presupuesto y rendiciones, y facturo servicios diagnósticos, genómicos y educativos. Armé una solución propia con Node.js y Claude que completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto. También mantengo la documentación regulatoria y de bioética, el inventario de equipamiento y la infraestructura informática, y construí el sitio del instituto. De esta función nació Vialo.",
     },
   },
   {
@@ -40,6 +43,18 @@ export const career: CareerEntry[] = [
     },
   },
   {
+    id: "self-employed",
+    kind: "work",
+    period: { en: "Dec 2022 — Present", es: "Dic 2022 — Presente" },
+    current: true,
+    title: { en: "Software Developer", es: "Desarrollador de Software" },
+    organization: { en: "Self-employed", es: "Independiente" },
+    description: {
+      en: "I design and ship web products end to end: database schema, APIs in Node.js and TypeScript, React and Next.js interfaces, and deployment. The rules that matter live in PostgreSQL: row-level security, triggers and transactional functions. Every project on this page is live.",
+      es: "Diseño y publico productos web de punta a punta: esquema de base de datos, APIs en Node.js y TypeScript, interfaces en React y Next.js, y despliegue. Las reglas que importan viven en PostgreSQL: seguridad por filas, triggers y funciones transaccionales. Todos los proyectos de esta página están en vivo.",
+    },
+  },
+  {
     id: "utn-ai-program",
     kind: "work",
     period: { en: "Several cohorts", es: "Varias camadas" },
@@ -51,21 +66,6 @@ export const career: CareerEntry[] = [
     description: {
       en: "A hands-on program where each participant works on a real project. In class I worked through with each of them how to apply AI to it.",
       es: "Un programa práctico en el que cada participante trabaja sobre un proyecto real. En clase resolvía con cada uno cómo aplicar IA a su proyecto.",
-    },
-  },
-  {
-    id: "imipp",
-    kind: "work",
-    period: { en: "Feb 2021 — Present", es: "Feb 2021 — Presente" },
-    current: true,
-    title: { en: "Administration & IT", es: "Administración y sistemas" },
-    organization: {
-      en: "Multidisciplinary Institute for Research in Pediatric Pathologies (IMIPP)",
-      es: "Instituto Multidisciplinario de Investigaciones en Patologías Pediátricas (IMIPP)",
-    },
-    description: {
-      en: "I manage procurement, payments, budgets and expense reporting, and invoice diagnostic, genomic and educational services. I automated administrative work with Node.js and Claude, maintain the regulatory and bioethics records, the equipment inventory and the IT infrastructure, and built the institute's website. This role is where Vialo was born.",
-      es: "Gestiono compras, pagos, presupuesto y rendiciones, y facturo servicios diagnósticos, genómicos y educativos. Automaticé tareas administrativas con Node.js y Claude, mantengo la documentación regulatoria y de bioética, el inventario de equipamiento y la infraestructura informática, y construí el sitio del instituto. De esta función nació Vialo.",
     },
   },
   {

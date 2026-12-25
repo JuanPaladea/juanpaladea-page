@@ -56,9 +56,9 @@ function App() {
         ) : (
           <>
             <HeroComponent />
-            <ProjectsComponent />
             <AboutMeComponent />
             <ExperienceComponent />
+            <ProjectsComponent />
             <TechnologiesComponent />
             <CertificationsComponent />
             <ContactForm />

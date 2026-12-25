@@ -6,6 +6,67 @@ junto con el sitio y los CVs. El perfil principal está en inglés y tiene una v
 **Última revisión:** 2026-12-25: se publicaron los textos y el cargo nuevo de Chatty, en español e
 inglés. El resto se comparó contra el perfil el 2026-12-20.
 
+## Pendiente de publicar
+
+Preparado el 2026-12-25: el IMIPP y Chatty pasan adelante, y Vialo queda como consecuencia. El resto
+de este archivo sigue mostrando lo publicado; al publicar esto, pasar los cambios a cada sección y
+borrar esta.
+
+### Titular
+
+- ES: Desarrollador Full-stack | Administración y sistemas en IMIPP | Implementación en Chatty | Automatizaciones e IA
+- EN: Full-stack Developer | Administration & IT at IMIPP | Implementation at Chatty | Automation & AI
+
+### Acerca de: reemplaza los tres primeros párrafos (ES)
+
+Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en
+patologías pediátricas del CONICET y el Ministerio de Salud de la Ciudad de Buenos Aires, en el
+Hospital de Niños Ricardo Gutiérrez. Facturo servicios diagnósticos y genómicos, y llevo compras,
+presupuesto y rendiciones.
+
+Para hacer mejor ese trabajo armé una solución propia con Node.js y Claude. Completa las rendiciones
+a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el
+presupuesto. Yo reviso todo antes de que salga.
+
+En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, soy especialista en
+implementación en el equipo de Customer Success. Parto de lo que le duele a cada cliente en su
+atención: mensajes sin responder, consultas que se enfrían, ventas que nadie sigue. Con eso armo la
+solución para que venda mejor. Puede ser organizar al equipo, ordenar el CRM, automatizar
+seguimientos o sumar un agente de IA, y no siempre hace falta IA.
+
+De mi trabajo en el instituto nació Vialo, una plataforma de gestión para laboratorios de
+investigación, pensada para las mismas tareas que hago ahí. Me formé como Técnico en Radiología en la
+UBA: llegué al software desde un hospital, y eso cambia cómo lo construyo.
+
+### Acerca de: reemplaza los tres primeros párrafos (EN)
+
+Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute
+run by CONICET and the Buenos Aires City Ministry of Health at the Ricardo Gutiérrez Children's
+Hospital. I invoice diagnostic and genomic services, and handle procurement, budgets and expense
+reporting.
+
+To get that work done better I built my own solution with Node.js and Claude. It fills in expense
+reports from the invoices, calculates the monthly statistics, records the services and keeps the
+budget up to date. I review everything before it goes out.
+
+At Chatty, a WhatsApp CRM and automation platform, I am an implementation specialist on the Customer
+Success team. I start from what hurts in each client's customer service: messages nobody answers,
+enquiries that go cold, sales nobody follows up. From there I build the solution that helps them sell
+better. It can be organising the team, setting up the CRM, automating follow-ups or adding an AI
+agent, and it does not always need AI.
+
+My work at the institute is where Vialo was born, a management platform for research laboratories,
+built for the same tasks I do there. I trained as a Radiology Technician at the University of Buenos
+Aires: I came to software from a hospital, and that shapes how I build it.
+
+### Experiencia
+
+- IMIPP, sumar (ES): Armé una solución propia con Node.js y Claude: completa rendiciones a partir de
+  las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto.
+- IMIPP, sumar (EN): Built my own solution with Node.js and Claude: it fills in expense reports from
+  the invoices, calculates the monthly statistics, records services and keeps the budget up to date.
+- Orden, si LinkedIn lo permite: IMIPP, Chatty, Desarrollador de Software.
+
 ## Titular
 
 - ES: Desarrollador Full-stack | APIs, automatizaciones y agentes de IA | Creador de Vialo
