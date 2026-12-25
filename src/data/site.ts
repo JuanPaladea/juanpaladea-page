@@ -28,8 +28,8 @@ export const pageTitle: Localized<string> = {
 };
 
 export const pageDescription: Localized<string> = {
-  en: `Juan Paladea is a full-stack developer in Buenos Aires who builds APIs, automations and AI agents. Creator of Vialo, Customer Success at Chatty, and more than ${yearsSince(IMIPP_SINCE)} years inside a pediatric research institute.`,
-  es: `Juan Paladea es un desarrollador full-stack de Buenos Aires que construye APIs, automatizaciones y agentes de IA. Creador de Vialo, Customer Success en Chatty y más de ${yearsSince(IMIPP_SINCE)} años dentro de un instituto de investigación en patologías pediátricas.`,
+  en: `Juan Paladea is a full-stack developer in Buenos Aires who builds APIs, automations and AI agents. Creator of Vialo, implementation specialist at Chatty, and more than ${yearsSince(IMIPP_SINCE)} years inside a pediatric research institute.`,
+  es: `Juan Paladea es un desarrollador full-stack de Buenos Aires que construye APIs, automatizaciones y agentes de IA. Creador de Vialo, especialista en implementación en Chatty y más de ${yearsSince(IMIPP_SINCE)} años dentro de un instituto de investigación en patologías pediátricas.`,
 };
 
 /** Served from this domain so the link never breaks or changes permissions. */
@@ -133,8 +133,8 @@ export const aboutMe: Localized<string>[] = [
     es: "Empecé a programar en 2021 y desarrollo profesionalmente desde 2022. Cursé dos años de Ciencias de la Computación en la UBA, completé CS50x de Harvard y un curso de programación backend. Todo lo que aprendí terminó en proyectos publicados, no en repositorios olvidados.",
   },
   {
-    en: "I also work in Customer Success at Chatty, a WhatsApp CRM and automation platform. I start from what hurts in each client's WhatsApp service: messages nobody answers, enquiries that go cold, sales nobody follows up. The solution can be a better-organised team, a CRM with its funnel, an automation or an AI agent, and it does not always need AI. It is the part I like most: sitting between what a product can do and what someone needs it to do.",
-    es: "También trabajo en Customer Success en Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp. Parto de lo que le duele a cada cliente en su atención por WhatsApp: mensajes sin responder, consultas que se enfrían, ventas que nadie sigue. La solución puede ser organizar mejor al equipo, un CRM con su embudo, una automatización o un agente de IA, y no siempre hace falta IA. Es la parte que más me gusta: estar entre lo que un producto puede hacer y lo que alguien necesita que haga.",
+    en: "I am also an implementation specialist on the Customer Success team at Chatty, a WhatsApp CRM and automation platform. I start from what hurts in each client's WhatsApp service: messages nobody answers, enquiries that go cold, sales nobody follows up. The solution can be a better-organised team, a CRM with its funnel, an automation or an AI agent, and it does not always need AI. It is the part I like most: sitting between what a product can do and what someone needs it to do.",
+    es: "También soy especialista en implementación en el equipo de Customer Success de Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp. Parto de lo que le duele a cada cliente en su atención por WhatsApp: mensajes sin responder, consultas que se enfrían, ventas que nadie sigue. La solución puede ser organizar mejor al equipo, un CRM con su embudo, una automatización o un agente de IA, y no siempre hace falta IA. Es la parte que más me gusta: estar entre lo que un producto puede hacer y lo que alguien necesita que haga.",
   },
 ];
 

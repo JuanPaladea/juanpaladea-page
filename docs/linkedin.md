@@ -6,6 +6,19 @@ junto con el sitio y los CVs. El perfil principal está en inglés y tiene una v
 **Última revisión:** 2026-12-25: se publicaron los dos textos de Chatty, en español e inglés. El resto
 se comparó contra el perfil el 2026-12-20.
 
+## Pendiente de publicar
+
+Preparado el 2026-12-25: el cargo de Chatty pasa de "Customer Success" a "Especialista en
+Implementación". El resto de este archivo sigue mostrando lo publicado; al publicar esto, pasar los
+cambios a cada sección y borrar esta. El titular no cambia.
+
+- **Cargo en Experiencia (ES):** Especialista en Implementación
+- **Cargo en Experiencia (EN):** Implementation Specialist
+- **Acerca de (ES), primera oración del párrafo de Chatty:** En Chatty, una plataforma de CRM y
+  automatizaciones sobre WhatsApp, soy especialista en implementación en el equipo de Customer Success.
+- **Acerca de (EN), primera oración del párrafo de Chatty:** At Chatty, a WhatsApp CRM and automation
+  platform, I am an implementation specialist on the Customer Success team.
+
 ## Titular
 
 - ES: Desarrollador Full-stack | APIs, automatizaciones y agentes de IA | Creador de Vialo
