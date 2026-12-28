@@ -3,12 +3,12 @@
 Texto publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza junto con
 el sitio y los CVs. El README vive en `JuanPaladea/JuanPaladea`.
 
-**Última revisión:** 2026-12-25. Publicado ese día. `hospital-backend` y `hospital-frontend`
+**Última revisión:** 2026-12-28: la bio y el README ya no dicen "Full-stack". `hospital-backend` y `hospital-frontend`
 quedaron privados.
 
 ## Bio
 
-Full-stack developer: APIs, automation and AI agents.
+Developer: APIs, automation and AI agents.
 
 ## Repositorios fijados
 
@@ -20,9 +20,9 @@ Los dos últimos son la prueba pública de Express, Jest, JWT y Swagger.
 ```markdown
 # Juan Paladea
 
-Full-stack developer: APIs, automation and AI agents, with a focus on the backend.
+Developer: APIs, automation and AI agents, with a focus on the backend.
 
-Desarrollador full-stack: APIs, automatizaciones y agentes de IA, con foco en backend.
+Desarrollador: APIs, automatizaciones y agentes de IA, con foco en backend.
 
 ## Work · Trabajo
 
