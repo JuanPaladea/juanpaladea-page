@@ -11,7 +11,6 @@ import { ui } from "../data/ui";
 import { PORTRAIT_SET, PORTRAIT_SIZES } from "../images";
 import { usePreferences } from "../preferences/context";
 import KineticName from "./motion/KineticName";
-import RotatingWord from "./motion/RotatingWord";
 import SignalField from "./motion/SignalField";
 import { ArrowRightIcon, DocumentIcon, GitHubIcon, GridIcon, LinkedInIcon } from "./ui/icons";
 
@@ -74,7 +73,8 @@ const HeroComponent = () => {
           className={`${row} title-font enter mt-5 text-2xl font-medium text-heading sm:text-3xl`}
           style={entrance(500)}
         >
-          {t(role)}: <span className="text-accent-soft"><RotatingWord words={t(roleFocus)} /></span>
+          {t(role)}
+          <span className="mt-2 block text-balance text-lg text-accent-soft sm:text-xl">{t(roleFocus).join(" | ")}</span>
         </p>
 
         <p className={`${row} enter mt-6 max-w-2xl text-lg leading-relaxed`} style={entrance(650)}>

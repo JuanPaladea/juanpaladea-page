@@ -3,13 +3,15 @@
 Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
 junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
-**Última revisión:** 2026-12-25: se publicaron los textos y el cargo nuevo de Chatty, en español e
-inglés. El resto se comparó contra el perfil el 2026-12-20.
+**Última revisión:** 2026-12-28: el titular ya no dice "Full-stack", y se corrigió Radiología en el
+Acerca de y en Formación, en español e inglés: es una carrera no finalizada. El 2026-12-25 se
+publicaron los textos y el cargo nuevo de Chatty, y se sumaron los enlaces a las webs de Chatty y del
+programa de la UTN en Experiencia. El resto se comparó contra el perfil el 2026-12-20.
 
 ## Titular
 
-- ES: Desarrollador Full-stack | Administración y sistemas en IMIPP | Implementación en Chatty | Automatizaciones e IA
-- EN: Full-stack Developer | Administration & IT at IMIPP | Implementation at Chatty | Automation & AI
+- ES: Desarrollador | Administración y sistemas en IMIPP | Implementación en Chatty | Automatizaciones e IA
+- EN: Developer | Administration & IT at IMIPP | Implementation at Chatty | Automation & AI
 
 ## Acerca de
 
@@ -29,8 +31,8 @@ solución para que venda mejor. Puede ser organizar al equipo, ordenar el CRM, a
 seguimientos o sumar un agente de IA, y no siempre hace falta IA.
 
 De mi trabajo en el instituto nació Vialo, una plataforma de gestión para laboratorios de
-investigación, pensada para las mismas tareas que hago ahí. Me formé como Técnico en Radiología en la
-UBA: llegué al software desde un hospital, y eso cambia cómo lo construyo.
+investigación, pensada para las mismas tareas que hago ahí. Llegué al
+software trabajando en un hospital, y eso cambia cómo lo construyo.
 
 También fui ayudante en el Programa Ejecutivo Presencial de Inteligencia Artificial de la UTN
 Buenos Aires, donde cada participante aplica IA a un proyecto real de su trabajo.
@@ -59,8 +61,8 @@ better. It can be organising the team, setting up the CRM, automating follow-ups
 agent, and it does not always need AI.
 
 My work at the institute is where Vialo was born, a management platform for research laboratories,
-built for the same tasks I do there. I trained as a Radiology Technician at the University of Buenos
-Aires: I came to software from a hospital, and that shapes how I build it.
+built for the same tasks I do there. I came to software while
+working in a hospital, and that shapes how I build it.
 
 ## Experiencia
 
@@ -81,10 +83,18 @@ Aires: I came to software from a hospital, and that shapes how I build it.
 - **Escribanía Pradelli**: escribanía contratada por el Banco de la Nación Argentina y el Banco
   Provincia para la gestión de créditos hipotecarios.
 
+### Enlaces en Experiencia
+
+Van como contenido multimedia de cada puesto y se ven igual en los dos idiomas.
+
+- **IMIPP**: la web del instituto.
+- **Chatty**: https://letschatty.com/ (sin `www`: con `www` LinkedIn no cargó la vista previa).
+- **UTN**: https://sceu.frba.utn.edu.ar/cursos/curso/programa-ejecutivo-presencial-de-inteligencia-artificial
+
 ## Formación
 
 - Ciencias de la Computación, UBA, 2022 — 2023: dos años de cursada, sin título.
-- Técnico Radiólogo, UBA.
+- Radiología, UBA: carrera no finalizada.
 - Bioquímica, UBA: carrera no finalizada.
 - Autodidacta, desde jun 2021.
 
