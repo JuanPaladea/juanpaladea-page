@@ -23,13 +23,13 @@ const IMIPP_SINCE = "2021-02-01";
  * keeps the open tab in step.
  */
 export const pageTitle: Localized<string> = {
-  en: "Juan Paladea — Full-stack Developer, APIs & AI Automation",
-  es: "Juan Paladea — Desarrollador Full-stack, APIs y automatización con IA",
+  en: "Juan Paladea — Developer, Automation & AI",
+  es: "Juan Paladea — Desarrollador, automatizaciones e IA",
 };
 
 export const pageDescription: Localized<string> = {
-  en: `Juan Paladea is a full-stack developer in Buenos Aires. More than ${yearsSince(IMIPP_SINCE)} years in administration and IT at a pediatric research institute, where he automated the paperwork, and implementation specialist at Chatty. Creator of Vialo.`,
-  es: `Juan Paladea es un desarrollador full-stack de Buenos Aires. Más de ${yearsSince(IMIPP_SINCE)} años en administración y sistemas de un instituto de investigación pediátrica, donde automatizó el trabajo administrativo, y especialista en implementación en Chatty. Creador de Vialo.`,
+  en: `Juan Paladea is a developer in Buenos Aires. More than ${yearsSince(IMIPP_SINCE)} years in administration and IT at a pediatric research institute, where he automated the paperwork, and implementation specialist at Chatty. Creator of Vialo.`,
+  es: `Juan Paladea es un desarrollador de Buenos Aires. Más de ${yearsSince(IMIPP_SINCE)} años en administración y sistemas de un instituto de investigación pediátrica, donde automatizó el trabajo administrativo, y especialista en implementación en Chatty. Creador de Vialo.`,
 };
 
 /** Served from this domain so the link never breaks or changes permissions. */
@@ -39,14 +39,14 @@ export const cvUrl: Record<Lang, string> = {
 };
 
 export const role: Localized<string> = {
-  en: "Full-stack Developer",
-  es: "Desarrollador Full-stack",
+  en: "Developer",
+  es: "Desarrollador",
 };
 
-/** The hero cycles through these after the role. */
+/** The rest of the LinkedIn headline, shown under the role. */
 export const roleFocus: Localized<string[]> = {
-  en: ["APIs", "automation", "AI agents"],
-  es: ["APIs", "automatizaciones", "agentes de IA"],
+  en: ["Administration & IT at IMIPP", "Implementation at Chatty", "Automation & AI"],
+  es: ["Administración y sistemas en IMIPP", "Implementación en Chatty", "Automatizaciones e IA"],
 };
 
 export const location: Localized<string> = {
@@ -60,8 +60,8 @@ export const englishLevel: Localized<string> = {
 };
 
 export const summary: Localized<string> = {
-  en: "I work in administration and IT at IMIPP, a pediatric research institute, where I built my own solution to automate expense reports, statistics and service records. At Chatty I implement what each company needs to serve and sell better over WhatsApp. My work at the institute is also where Vialo was born, my management platform for laboratories.",
-  es: "Trabajo en la administración y los sistemas del IMIPP, un instituto de investigación pediátrica, donde armé una solución propia que automatiza rendiciones, estadísticas y registro de servicios. En Chatty implemento lo que cada empresa necesita para atender y vender mejor por WhatsApp. De mi trabajo en el instituto nació también Vialo, mi plataforma de gestión para laboratorios.",
+  en: "Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute. To get that work done better I built my own solution with Node.js and Claude. At Chatty I am an implementation specialist: I start from what hurts in each client's WhatsApp service and build the solution that helps them sell better. My work at the institute is where Vialo was born, my management platform for research laboratories.",
+  es: "Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en patologías pediátricas. Para hacer mejor ese trabajo armé una solución propia con Node.js y Claude. En Chatty soy especialista en implementación: parto de lo que le duele a cada cliente en su atención por WhatsApp y armo la solución para que venda mejor. De mi trabajo en el instituto nació Vialo, mi plataforma de gestión para laboratorios de investigación.",
 };
 
 export const navLinks: { href: string; label: Localized<string> }[] = [

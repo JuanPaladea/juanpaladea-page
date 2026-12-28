@@ -3,14 +3,15 @@
 Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
 junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
-**Última revisión:** 2026-12-25: se publicaron los textos y el cargo nuevo de Chatty, en español e
+**Última revisión:** 2026-12-28: el titular ya no dice "Full-stack", y se comparó contra el perfil
+junto con el Acerca de en español. El 2026-12-25 se publicaron los textos y el cargo nuevo de Chatty, en español e
 inglés, y se sumaron los enlaces a las webs de Chatty y del programa de la UTN en Experiencia. El
 resto se comparó contra el perfil el 2026-12-20.
 
 ## Titular
 
-- ES: Desarrollador Full-stack | Administración y sistemas en IMIPP | Implementación en Chatty | Automatizaciones e IA
-- EN: Full-stack Developer | Administration & IT at IMIPP | Implementation at Chatty | Automation & AI
+- ES: Desarrollador | Administración y sistemas en IMIPP | Implementación en Chatty | Automatizaciones e IA
+- EN: Developer | Administration & IT at IMIPP | Implementation at Chatty | Automation & AI
 
 ## Acerca de
 

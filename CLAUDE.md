@@ -20,7 +20,10 @@ solo después de que Juan apruebe ese cambio puntual.
 
 ## Perfil
 
-- **Rol:** Desarrollador Full-stack: APIs, automatizaciones y agentes de IA. Foco en backend.
+- **Rol:** Desarrollador. **No decir "Full-stack" en el sitio ni en los CVs.** Lo pidió Juan
+  (2026-12-28).
+- **Titular:** el sitio y los CVs llevan el mismo que LinkedIn: Desarrollador | Administración y sistemas en IMIPP |
+  Implementación en Chatty | Automatizaciones e IA.
 - **Base:** Buenos Aires, UTC−3. Inglés C2 (EF SET).
 - **Hilo de la historia:** llegó al software desde un hospital, y por eso modela flujos clínicos
   y operativos desde adentro.
