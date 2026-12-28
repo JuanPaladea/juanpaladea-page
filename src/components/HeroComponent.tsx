@@ -74,7 +74,7 @@ const HeroComponent = () => {
           style={entrance(500)}
         >
           {t(role)}
-          <span className="mt-2 block text-lg text-accent-soft sm:text-xl">{t(roleFocus).join(" | ")}</span>
+          <span className="mt-2 block text-balance text-lg text-accent-soft sm:text-xl">{t(roleFocus).join(" | ")}</span>
         </p>
 
         <p className={`${row} enter mt-6 max-w-2xl text-lg leading-relaxed`} style={entrance(650)}>

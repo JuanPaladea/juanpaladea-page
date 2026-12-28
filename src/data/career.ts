@@ -13,6 +13,18 @@ export interface CareerEntry {
 
 export const career: CareerEntry[] = [
   {
+    id: "self-employed",
+    kind: "work",
+    period: { en: "Dec 2022 — Present", es: "Dic 2022 — Presente" },
+    current: true,
+    title: { en: "Software Developer", es: "Desarrollador de Software" },
+    organization: { en: "Self-employed", es: "Independiente" },
+    description: {
+      en: "I design and ship web products end to end: database schema, APIs in Node.js and TypeScript, React and Next.js interfaces, and deployment. The rules that matter live in PostgreSQL: row-level security, triggers and transactional functions. Every project on this page is live.",
+      es: "Diseño y publico productos web de punta a punta: esquema de base de datos, APIs en Node.js y TypeScript, interfaces en React y Next.js, y despliegue. Las reglas que importan viven en PostgreSQL: seguridad por filas, triggers y funciones transaccionales. Todos los proyectos de esta página están en vivo.",
+    },
+  },
+  {
     id: "imipp",
     kind: "work",
     period: { en: "Feb 2021 — Present", es: "Feb 2021 — Presente" },
@@ -23,8 +35,8 @@ export const career: CareerEntry[] = [
       es: "Instituto Multidisciplinario de Investigaciones en Patologías Pediátricas (IMIPP)",
     },
     description: {
-      en: "I manage procurement, payments, budgets and expense reporting, and invoice diagnostic, genomic and educational services. I built my own solution with Node.js and Claude that fills in expense reports from the invoices, calculates the monthly statistics, records the services and keeps the budget up to date. I also maintain the regulatory and bioethics records, the equipment inventory and the IT infrastructure, and built the institute's website. Vialo was born from this role.",
-      es: "Gestiono compras, pagos, presupuesto y rendiciones, y facturo servicios diagnósticos, genómicos y educativos. Armé una solución propia con Node.js y Claude que completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto. También mantengo la documentación regulatoria y de bioética, el inventario de equipamiento y la infraestructura informática, y construí el sitio del instituto. De esta función nació Vialo.",
+      en: "I built my own solution with Node.js and Claude that fills in expense reports from the invoices, calculates the monthly statistics, records the services and keeps the budget up to date. I also built the institute's website and maintain the IT infrastructure. I know those processes from doing them: procurement, budgets, invoicing and regulatory records. Vialo was born from this role.",
+      es: "Armé una solución propia con Node.js y Claude que completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto. También construí el sitio del instituto y mantengo la infraestructura informática. Conozco esos procesos porque los hago: compras, presupuesto, facturación y documentación regulatoria. De esta función nació Vialo.",
     },
   },
   {
@@ -40,18 +52,6 @@ export const career: CareerEntry[] = [
     description: {
       en: "I find what hurts in each client's WhatsApp customer service and build the solution, so they serve and sell better. Depending on the case, that means organising the team, setting up the CRM and its funnel, automating follow-ups or designing an AI agent. I run the implementation end to end, audit conversations and set up the metrics that turn into concrete changes.",
       es: "Busco qué le duele a cada cliente en su atención por WhatsApp y armo la solución, para que atienda y venda mejor. Según el caso, es organizar al equipo, ordenar el CRM y su embudo, automatizar seguimientos o diseñar un agente de IA. Llevo la implementación de punta a punta, audito conversaciones y armo las métricas que se convierten en cambios concretos.",
-    },
-  },
-  {
-    id: "self-employed",
-    kind: "work",
-    period: { en: "Dec 2022 — Present", es: "Dic 2022 — Presente" },
-    current: true,
-    title: { en: "Software Developer", es: "Desarrollador de Software" },
-    organization: { en: "Self-employed", es: "Independiente" },
-    description: {
-      en: "I design and ship web products end to end: database schema, APIs in Node.js and TypeScript, React and Next.js interfaces, and deployment. The rules that matter live in PostgreSQL: row-level security, triggers and transactional functions. Every project on this page is live.",
-      es: "Diseño y publico productos web de punta a punta: esquema de base de datos, APIs en Node.js y TypeScript, interfaces en React y Next.js, y despliegue. Las reglas que importan viven en PostgreSQL: seguridad por filas, triggers y funciones transaccionales. Todos los proyectos de esta página están en vivo.",
     },
   },
   {
@@ -80,20 +80,6 @@ export const career: CareerEntry[] = [
     description: {
       en: "Formal grounding in algorithms, data structures and computing fundamentals. I moved to self-directed study to make it fit with full-time work.",
       es: "Base formal en algoritmos, estructuras de datos y fundamentos de computación. Pasé al estudio autodirigido para hacerlo compatible con el trabajo full-time.",
-    },
-  },
-  {
-    id: "radiology",
-    kind: "education",
-    period: { en: "2018 — 2021", es: "2018 — 2021" },
-    title: { en: "Radiology — degree not completed", es: "Radiología — carrera no finalizada" },
-    organization: {
-      en: "University of Buenos Aires, School of Medicine",
-      es: "Universidad de Buenos Aires, Facultad de Medicina",
-    },
-    description: {
-      en: "Coursework in the radiology technician degree, which I did not finish.",
-      es: "Cursada de la tecnicatura en Radiología, que no terminé.",
     },
   },
 ];

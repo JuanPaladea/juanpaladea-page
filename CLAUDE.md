@@ -22,7 +22,7 @@ solo después de que Juan apruebe ese cambio puntual.
 
 - **Rol:** Desarrollador. **No decir "Full-stack" en el sitio ni en los CVs.** Lo pidió Juan
   (2026-12-28).
-- **Titular:** el sitio y los CVs llevan el mismo que LinkedIn: Desarrollador | Administración y sistemas en IMIPP |
+- **Titular:** los CVs llevan el mismo que LinkedIn, y el sitio las mismas partes con Automatizaciones e IA primero: Desarrollador | Administración y sistemas en IMIPP |
   Implementación en Chatty | Automatizaciones e IA.
 - **Base:** Buenos Aires, UTC−3. Inglés C2 (EF SET).
 - **Hilo de la historia:** llegó al software desde un hospital, y por eso modela flujos clínicos
@@ -76,9 +76,12 @@ las actuales salen de una copia local con clientes y cifras inventados.
 
 ## Reglas de contenido
 
-- **El protagonismo es del trabajo administrativo en el IMIPP, con la solución que Juan armó para
-  hacerlo, y del trabajo en Chatty.** Vialo es una consecuencia de eso y su prueba: nunca es lo
-  primero que se menciona. Lo pidió Juan expresamente (2026-12-25).
+- **La web se orienta al perfil de desarrollador**: primero qué construye Juan y con qué, después el
+  IMIPP y Chatty como los lugares donde lo aplica. Lo pidió Juan expresamente (2026-12-28), y en la
+  web reemplaza la regla anterior. En LinkedIn y los CVs el protagonismo sigue siendo del trabajo en
+  el IMIPP, con la solución que armó, y en Chatty.
+- **Radiología no aparece en la web.** Va solo en el CV, que tiene que estar completo, y en LinkedIn,
+  siempre como carrera no finalizada.
 - La solución del IMIPP (Node.js y Claude) completa rendiciones, calcula la estadística mensual,
   registra servicios, mantiene el presupuesto y deja correos en borrador, y Juan revisa todo. No se
   publican nombres, cuentas, montos ni sistemas internos del instituto.
@@ -94,12 +97,13 @@ las actuales salen de una copia local con clientes y cifras inventados.
 
 ## Diseño
 
-- **Orden de la portada:** hero, Sobre mí, Experiencia, Proyectos, Habilidades, Certificaciones y
-  Contacto. Primero el trabajo, después los proyectos que lo prueban.
+- **Orden de la portada:** hero, Sobre mí, Proyectos, Habilidades, Experiencia, Certificaciones y
+  Contacto. Primero lo que construye, después dónde trabaja.
 - **La portada va corta.** Habilidades muestra solo las herramientas detrás de los proyectos (la
   lista completa está en el CV), las certificaciones van en una línea cada una, y el recorrido de un
   cambio vive en la página de Vialo. Lo pidió Juan expresamente.
-- En Experiencia y en los CVs, el orden es IMIPP, Chatty, desarrollador independiente y UTN.
+- En Experiencia de la web, el orden es desarrollador independiente, IMIPP, Chatty y UTN. En los CVs,
+  IMIPP, Chatty, desarrollador independiente y UTN.
 - **Un solo borde izquierdo.** Nada de columnas centradas en la página ni subtítulos alineados a
   la derecha: todo arranca alineado con los títulos de sección. Lo pidió Juan expresamente.
 - Colores solo con los tokens semánticos de `src/index.css`, en tema claro y oscuro.

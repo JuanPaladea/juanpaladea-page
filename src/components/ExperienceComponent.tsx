@@ -34,7 +34,7 @@ const ExperienceComponent = () => {
     <Section id="experience" aria-labelledby="experience-heading">
       <SectionHeading
         id="experience-heading"
-        index={2}
+        index={4}
         title={t(sectionCopy.experience.title)}
         subtitle={t(sectionCopy.experience.subtitle)}
       />

@@ -21,7 +21,7 @@ const ProjectsComponent = () => {
     <Section id="projects" aria-labelledby="projects-heading">
       <SectionHeading
         id="projects-heading"
-        index={3}
+        index={2}
         title={t(sectionCopy.projects.title)}
         subtitle={t(sectionCopy.projects.subtitle)}
       />

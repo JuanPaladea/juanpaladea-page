@@ -28,8 +28,8 @@ export const pageTitle: Localized<string> = {
 };
 
 export const pageDescription: Localized<string> = {
-  en: `Juan Paladea is a developer in Buenos Aires. More than ${yearsSince(IMIPP_SINCE)} years in administration and IT at a pediatric research institute, where he automated the paperwork, and implementation specialist at Chatty. Creator of Vialo.`,
-  es: `Juan Paladea es un desarrollador de Buenos Aires. Más de ${yearsSince(IMIPP_SINCE)} años en administración y sistemas de un instituto de investigación pediátrica, donde automatizó el trabajo administrativo, y especialista en implementación en Chatty. Creador de Vialo.`,
+  en: "Juan Paladea is a developer in Buenos Aires. He builds web products end to end with Node.js, TypeScript, PostgreSQL, React and Next.js, plus automations and AI agents. Creator of Vialo, a management platform for research laboratories.",
+  es: "Juan Paladea es un desarrollador de Buenos Aires. Construye productos web de punta a punta con Node.js, TypeScript, PostgreSQL, React y Next.js, además de automatizaciones y agentes de IA. Creador de Vialo, una plataforma de gestión para laboratorios de investigación.",
 };
 
 /** Served from this domain so the link never breaks or changes permissions. */
@@ -43,10 +43,10 @@ export const role: Localized<string> = {
   es: "Desarrollador",
 };
 
-/** The rest of the LinkedIn headline, shown under the role. */
+/** The rest of the LinkedIn headline, with the development part first. */
 export const roleFocus: Localized<string[]> = {
-  en: ["Administration & IT at IMIPP", "Implementation at Chatty", "Automation & AI"],
-  es: ["Administración y sistemas en IMIPP", "Implementación en Chatty", "Automatizaciones e IA"],
+  en: ["Automation & AI", "Implementation at Chatty", "Administration & IT at IMIPP"],
+  es: ["Automatizaciones e IA", "Implementación en Chatty", "Administración y sistemas en IMIPP"],
 };
 
 export const location: Localized<string> = {
@@ -60,15 +60,15 @@ export const englishLevel: Localized<string> = {
 };
 
 export const summary: Localized<string> = {
-  en: "Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute. To get that work done better I built my own solution with Node.js and Claude. At Chatty I am an implementation specialist: I start from what hurts in each client's WhatsApp service and build the solution that helps them sell better. My work at the institute is where Vialo was born, my management platform for research laboratories.",
-  es: "Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en patologías pediátricas. Para hacer mejor ese trabajo armé una solución propia con Node.js y Claude. En Chatty soy especialista en implementación: parto de lo que le duele a cada cliente en su atención por WhatsApp y armo la solución para que venda mejor. De mi trabajo en el instituto nació Vialo, mi plataforma de gestión para laboratorios de investigación.",
+  en: "I build complete web products, from the database to the interface, with Node.js, TypeScript, PostgreSQL, React and Next.js. At IMIPP, a pediatric research institute, I automated the administrative work with my own solution, and that is where Vialo was born, my management platform for laboratories. At Chatty I implement CRM, automations and AI agents over WhatsApp.",
+  es: "Construyo productos web completos, de la base de datos a la interfaz, con Node.js, TypeScript, PostgreSQL, React y Next.js. En el IMIPP, un instituto de investigación pediátrica, automaticé el trabajo administrativo con una solución propia, y de ahí nació Vialo, mi plataforma de gestión para laboratorios. En Chatty implemento CRM, automatizaciones y agentes de IA sobre WhatsApp.",
 };
 
 export const navLinks: { href: string; label: Localized<string> }[] = [
   { href: "#aboutme", label: { en: "About me", es: "Sobre mí" } },
-  { href: "#experience", label: { en: "Experience", es: "Experiencia" } },
   { href: "#projects", label: { en: "Projects", es: "Proyectos" } },
   { href: "#skills", label: { en: "Skills", es: "Habilidades" } },
+  { href: "#experience", label: { en: "Experience", es: "Experiencia" } },
 ];
 
 export const contactNavLabel: Localized<string> = { en: "Contact", es: "Contacto" };
@@ -77,8 +77,8 @@ export const sectionCopy = {
   about: {
     title: { en: "About me", es: "Sobre mí" },
     subtitle: {
-      en: "From the hospital to the code",
-      es: "Del hospital al código",
+      en: "What I build and how",
+      es: "Qué construyo y cómo",
     },
   },
   experience: {
@@ -121,24 +121,20 @@ export const aboutLead: Localized<string> = {
 
 export const aboutMe: Localized<string>[] = [
   {
-    en: "Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute inside a children's hospital. I invoice diagnostic and genomic services, manage procurement, payments, budgets and expense reporting, and maintain the regulatory documentation and the IT infrastructure.",
-    es: "Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en patologías pediátricas dentro de un hospital de niños. Facturo servicios diagnósticos y genómicos, gestiono compras, pagos, presupuesto y rendiciones, y mantengo la documentación regulatoria y la infraestructura informática.",
+    en: "I am a developer. I design and ship web products end to end: the database schema, the APIs in Node.js and TypeScript, the React and Next.js interface, and the deployment. I like to put the important rules in PostgreSQL, with row-level security, history in triggers and transactional functions, so they hold no matter where a change comes from.",
+    es: "Soy desarrollador. Diseño y publico productos web de punta a punta: el esquema de la base de datos, las APIs en Node.js y TypeScript, la interfaz en React y Next.js, y el despliegue. Me gusta poner las reglas importantes en PostgreSQL, con seguridad por filas, historial en triggers y funciones transaccionales, para que se cumplan venga de donde venga el cambio.",
   },
   {
-    en: "To get that work done better I built my own solution with Node.js and Claude. It fills in expense reports from the invoices, calculates the monthly statistics, records the services with their prices, keeps the budget up to date and drafts the emails. I review everything before it goes out.",
-    es: "Para hacer mejor ese trabajo armé una solución propia con Node.js y Claude. Completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios con su precio, mantiene al día el presupuesto y deja los correos en borrador. Yo reviso todo antes de que salga.",
+    en: "Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute. To get that work done better I built my own solution with Node.js and Claude: it fills in expense reports from the invoices, calculates the monthly statistics, records the services and keeps the budget up to date. I review everything before it goes out. From that same work came Vialo, a management platform for research laboratories.",
+    es: "Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en patologías pediátricas. Para hacer mejor ese trabajo armé una solución propia con Node.js y Claude: completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto. Yo reviso todo antes de que salga. De ese mismo trabajo nació Vialo, una plataforma de gestión para laboratorios de investigación.",
   },
   {
-    en: "At the same time, I am an implementation specialist on the Customer Success team at Chatty, a WhatsApp CRM and automation platform. I start from what hurts in each client's WhatsApp service: messages nobody answers, enquiries that go cold, sales nobody follows up. The solution can be a better-organised team, a CRM with its funnel, an automation or an AI agent, and it does not always need AI. It is the part I like most: sitting between what a product can do and what someone needs it to do.",
-    es: "En paralelo soy especialista en implementación en el equipo de Customer Success de Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp. Parto de lo que le duele a cada cliente en su atención por WhatsApp: mensajes sin responder, consultas que se enfrían, ventas que nadie sigue. La solución puede ser organizar mejor al equipo, un CRM con su embudo, una automatización o un agente de IA, y no siempre hace falta IA. Es la parte que más me gusta: estar entre lo que un producto puede hacer y lo que alguien necesita que haga.",
+    en: "At Chatty, a WhatsApp CRM and automation platform, I am an implementation specialist. I start from what hurts in each client's customer service and build the solution: a CRM with its funnel, an automation or an AI agent, and it does not always need AI. It is the part I like most: sitting between what a product can do and what someone needs it to do.",
+    es: "En Chatty, una plataforma de CRM y automatizaciones sobre WhatsApp, soy especialista en implementación. Parto de lo que le duele a cada cliente en su atención y armo la solución: un CRM con su embudo, una automatización o un agente de IA, y no siempre hace falta IA. Es la parte que más me gusta: estar entre lo que un producto puede hacer y lo que alguien necesita que haga.",
   },
   {
-    en: "Vialo is a consequence of my work at the institute, and the proof of it: a management platform for research laboratories, built for the same tasks I do there every day.",
-    es: "Vialo es una consecuencia de mi trabajo en el instituto, y su prueba: una plataforma de gestión para laboratorios de investigación, pensada para las mismas tareas que hago ahí todos los días.",
-  },
-  {
-    en: "I started programming in 2021 and have built software professionally since 2022. I studied computer science at UBA for two years, then completed Harvard's CS50x and a backend programming course. Everything I learned ended up in published projects, not in forgotten repositories.",
-    es: "Empecé a programar en 2021 y desarrollo profesionalmente desde 2022. Cursé dos años de Ciencias de la Computación en la UBA, completé CS50x de Harvard y un curso de programación backend. Todo lo que aprendí terminó en proyectos publicados, no en repositorios olvidados.",
+    en: "I started programming in 2021 and have built software professionally since 2022. I studied computer science at UBA for two years, then completed Harvard's CS50x and a backend programming course.",
+    es: "Empecé a programar en 2021 y desarrollo profesionalmente desde 2022. Cursé dos años de Ciencias de la Computación en la UBA, completé CS50x de Harvard y un curso de programación backend.",
   },
 ];
 
@@ -150,14 +146,6 @@ export interface AboutStat {
 }
 
 export const aboutStats: AboutStat[] = [
-  {
-    value: yearsSince(IMIPP_SINCE),
-    suffix: "+",
-    label: {
-      en: "years inside a research institute",
-      es: "años dentro de un instituto de investigación",
-    },
-  },
   {
     value: yearsSince("2022-12-01"),
     suffix: "+",
@@ -175,6 +163,14 @@ export const aboutStats: AboutStat[] = [
     label: {
       en: "Vialo modules sharing permissions and history",
       es: "módulos de Vialo con permisos e historial en común",
+    },
+  },
+  {
+    value: yearsSince(IMIPP_SINCE),
+    suffix: "+",
+    label: {
+      en: "years inside a research institute",
+      es: "años dentro de un instituto de investigación",
     },
   },
 ];
