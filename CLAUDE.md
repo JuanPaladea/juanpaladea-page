@@ -44,7 +44,8 @@ solo después de que Juan apruebe ese cambio puntual.
 
 ### Formación
 
-- Técnico en Radiología, UBA, Facultad de Medicina (2018 — 2021).
+- Radiología, UBA, Facultad de Medicina (2018 — 2021): **carrera no finalizada**. Juan no es técnico
+  en Radiología: nunca presentarlo como título (corregido por Juan el 2026-12-28).
 - Ciencias de la Computación, UBA, Exactas: dos años de cursada (2022 — 2023).
 - CS50x (Harvard), Programación Backend (Coderhouse), EF SET C2.
 

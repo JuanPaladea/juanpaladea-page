@@ -86,14 +86,14 @@ export const career: CareerEntry[] = [
     id: "radiology",
     kind: "education",
     period: { en: "2018 — 2021", es: "2018 — 2021" },
-    title: { en: "Radiology Technician", es: "Técnico en Radiología" },
+    title: { en: "Radiology — degree not completed", es: "Radiología — carrera no finalizada" },
     organization: {
       en: "University of Buenos Aires, School of Medicine",
       es: "Universidad de Buenos Aires, Facultad de Medicina",
     },
     description: {
-      en: "Completed degree with clinical practice in hospitals, working alongside physicians, technicians and patients. The domain knowledge behind my backend work comes from here.",
-      es: "Título completo con práctica clínica en hospitales, junto a médicos, técnicos y pacientes. De acá viene el conocimiento de dominio detrás de mi trabajo backend.",
+      en: "Coursework in the radiology technician degree, which I did not finish.",
+      es: "Cursada de la tecnicatura en Radiología, que no terminé.",
     },
   },
 ];

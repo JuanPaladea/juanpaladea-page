@@ -121,8 +121,8 @@ export const aboutLead: Localized<string> = {
 
 export const aboutMe: Localized<string>[] = [
   {
-    en: "Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute inside a children's hospital. I invoice diagnostic and genomic services, manage procurement, payments, budgets and expense reporting, and maintain the regulatory documentation and the IT infrastructure. I trained as a radiology technician at the University of Buenos Aires, with clinical practice in hospitals, so I know what each study is and who depends on it.",
-    es: "Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en patologías pediátricas dentro de un hospital de niños. Facturo servicios diagnósticos y genómicos, gestiono compras, pagos, presupuesto y rendiciones, y mantengo la documentación regulatoria y la infraestructura informática. Me formé como Técnico en Radiología en la UBA, con práctica clínica en hospitales, así que sé qué es cada estudio y quién depende de él.",
+    en: "Since 2021 I have worked in administration and IT at IMIPP, a pediatric pathology research institute inside a children's hospital. I invoice diagnostic and genomic services, manage procurement, payments, budgets and expense reporting, and maintain the regulatory documentation and the IT infrastructure.",
+    es: "Desde 2021 trabajo en la administración y los sistemas del IMIPP, un instituto de investigación en patologías pediátricas dentro de un hospital de niños. Facturo servicios diagnósticos y genómicos, gestiono compras, pagos, presupuesto y rendiciones, y mantengo la documentación regulatoria y la infraestructura informática.",
   },
   {
     en: "To get that work done better I built my own solution with Node.js and Claude. It fills in expense reports from the invoices, calculates the monthly statistics, records the services with their prices, keeps the budget up to date and drafts the emails. I review everything before it goes out.",

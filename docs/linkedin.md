@@ -8,6 +8,9 @@ junto con el Acerca de en español. El 2026-12-25 se publicaron los textos y el 
 inglés, y se sumaron los enlaces a las webs de Chatty y del programa de la UTN en Experiencia. El
 resto se comparó contra el perfil el 2026-12-20.
 
+**Pendiente de publicar:** el perfil todavía presenta a Juan como Técnico en Radiología, en el Acerca
+de (español e inglés) y en Formación. No terminó la carrera; abajo está el texto corregido.
+
 ## Titular
 
 - ES: Desarrollador | Administración y sistemas en IMIPP | Implementación en Chatty | Automatizaciones e IA
@@ -31,8 +34,8 @@ solución para que venda mejor. Puede ser organizar al equipo, ordenar el CRM, a
 seguimientos o sumar un agente de IA, y no siempre hace falta IA.
 
 De mi trabajo en el instituto nació Vialo, una plataforma de gestión para laboratorios de
-investigación, pensada para las mismas tareas que hago ahí. Me formé como Técnico en Radiología en la
-UBA: llegué al software desde un hospital, y eso cambia cómo lo construyo.
+investigación, pensada para las mismas tareas que hago ahí. Llegué al
+software trabajando en un hospital, y eso cambia cómo lo construyo.
 
 También fui ayudante en el Programa Ejecutivo Presencial de Inteligencia Artificial de la UTN
 Buenos Aires, donde cada participante aplica IA a un proyecto real de su trabajo.
@@ -61,8 +64,8 @@ better. It can be organising the team, setting up the CRM, automating follow-ups
 agent, and it does not always need AI.
 
 My work at the institute is where Vialo was born, a management platform for research laboratories,
-built for the same tasks I do there. I trained as a Radiology Technician at the University of Buenos
-Aires: I came to software from a hospital, and that shapes how I build it.
+built for the same tasks I do there. I came to software while
+working in a hospital, and that shapes how I build it.
 
 ## Experiencia
 
@@ -94,7 +97,7 @@ Van como contenido multimedia de cada puesto y se ven igual en los dos idiomas.
 ## Formación
 
 - Ciencias de la Computación, UBA, 2022 — 2023: dos años de cursada, sin título.
-- Técnico Radiólogo, UBA.
+- Radiología, UBA: carrera no finalizada.
 - Bioquímica, UBA: carrera no finalizada.
 - Autodidacta, desde jun 2021.
 
