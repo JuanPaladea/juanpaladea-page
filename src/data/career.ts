@@ -35,8 +35,8 @@ export const career: CareerEntry[] = [
       es: "Instituto Multidisciplinario de Investigaciones en Patologías Pediátricas (IMIPP)",
     },
     description: {
-      en: "I built my own solution with Node.js and Claude that fills in expense reports from the invoices, calculates the monthly statistics, records the services and keeps the budget up to date. I also built the institute's website and maintain the IT infrastructure. I know those processes from doing them: procurement, budgets, invoicing and regulatory records. Vialo was born from this role.",
-      es: "Armé una solución propia con Node.js y Claude que completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto. También construí el sitio del instituto y mantengo la infraestructura informática. Conozco esos procesos porque los hago: compras, presupuesto, facturación y documentación regulatoria. De esta función nació Vialo.",
+      en: "I built my own solution with Node.js and Claude that fills in expense reports from the invoices, calculates the monthly statistics, records the services and keeps the budget up to date. I also maintain the institute's website and its IT infrastructure. I know those processes from doing them: procurement, budgets, invoicing and regulatory records. Vialo was born from this role.",
+      es: "Armé una solución propia con Node.js y Claude que completa las rendiciones a partir de las facturas, calcula la estadística mensual, registra los servicios y mantiene al día el presupuesto. También mantengo la web del instituto y su infraestructura informática. Conozco esos procesos porque los hago: compras, presupuesto, facturación y documentación regulatoria. De esta función nació Vialo.",
     },
   },
   {

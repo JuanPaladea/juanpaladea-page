@@ -62,9 +62,9 @@ export const skillGroups: SkillGroup[] = [
     items: [
       { name: "GitHub", icon: icon("github") },
       { name: "Vitest", icon: icon("vitest") },
+      { name: "Playwright" },
       { name: "Claude Code", icon: "/icons/claude.ico" },
       { name: "Vercel", icon: icon("vercel") },
-      { name: "Netlify", icon: icon("netlify") },
     ],
   },
 ];

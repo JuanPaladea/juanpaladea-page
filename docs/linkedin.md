@@ -69,7 +69,8 @@ working in a hospital, and that shapes how I build it.
 - **Administración y sistemas**, IMIPP, feb 2021 — presente. Va primera. Facturación, compras,
   presupuesto y rendiciones, la solución propia con Node.js y Claude (completa rendiciones, calcula
   la estadística mensual, registra servicios y mantiene el presupuesto, y Juan revisa todo),
-  documentación regulatoria, inventario, sistemas y el sitio del instituto. Termina en "De esta
+  documentación regulatoria, inventario, sistemas y la web del instituto, que Juan mantiene (el sitio
+  que había armado se dio de baja el 2026-12-28). Termina en "De esta
   función nació Vialo".
 - **Especialista en Implementación** (EN: Implementation Specialist), Chatty, oct 2025 — presente. Abre con las soluciones a los dolores de los
   clientes en su atención por WhatsApp, para que atiendan y vendan mejor. Sigue con el relevamiento,
@@ -108,6 +109,16 @@ español de los proyectos, así que se ven en inglés en los dos idiomas.
 - **Libelulis** · libelulis.com.ar: tienda de accesorios marmolados hechos a mano, con panel de
   gestión.
 - **En una nota · Ensalada mixta** · enunanota.com.ar: juego para cantar con amigos.
+
+**Pendiente de publicar (2026-12-29):** en los proyectos Libelulis y En una nota, cambiar la aptitud
+Netlify por Vercel si figura; en la experiencia del IMIPP, que diga que mantiene la web del instituto y
+no que la construyó. Texto nuevo de En una nota, en inglés:
+
+> A music game to sing along with friends: 16 curated playlists with more than 1,000 songs, built
+> without a framework and playable offline with your own audio. It has a daily challenge, duels by link,
+> phones that work as buzzers and a ranking the database verifies step by step, so the browser never
+> computes a score.
+
 - **Backend E-Commerce**: el proyecto del curso de Coderhouse, que sigue publicado.
 
 ## Aptitudes

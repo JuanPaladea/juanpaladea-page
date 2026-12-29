@@ -58,14 +58,18 @@ Orden en el sitio: Vialo, Libelulis, En una nota.
   Servicios, Presupuesto, Documentos (antes Protocolos), Seguridad e Higiene y Bioterio. Con permisos por rol e historial de cada cambio.
   **Siempre aclarar que nace de la función de Juan como personal del IMIPP.** Código privado.
 - **Libelulis** (libelulis.com.ar): tienda de accesorios marmolados hechos a mano. Next.js,
-  Supabase y Netlify, con pedidos por WhatsApp, reserva de piezas y panel de gestión. Reemplaza a
+  Supabase y Vercel, con pedidos por WhatsApp, reserva de piezas y panel de gestión. Reemplaza a
   IMIPP en Proyectos por pedido de Juan. Código privado.
 - **En una nota · Ensalada mixta** (enunanota.com.ar): juego para cantar con amigos. JavaScript
-  sin framework, 16 playlists, más de 1000 canciones, cuentas con Google y ranking verificado en
-  Postgres. Código público.
+  sin framework, 16 playlists, más de 1000 canciones, cuentas con Google, ranking verificado en
+  Postgres, desafío del día, duelos por link y celulares como pulsadores. Neon y Vercel. Código público.
 
-**El sitio del IMIPP ya no se muestra en Proyectos.** El IMIPP sigue en Experiencia. Si se lo
-menciona, ya no usa Firestore: el contenido pasó al repositorio.
+**El sitio del IMIPP ya no se muestra en Proyectos.** El IMIPP sigue en Experiencia. El sitio
+que armó Juan se dio de baja el 2026-12-28 y redirige a la web oficial (imipp.conicet.gov.ar), que Juan
+mantiene: decir "mantengo la web", no "construí el sitio".
+
+**Los tres proyectos están alojados en Vercel** (verificado el 2026-12-29). Libelulis y En una nota
+salieron de Netlify el 2026-12-28: no nombrar Netlify como tecnología de ningún proyecto.
 
 **Hospital Backend tampoco se muestra**, ni en el sitio, ni en los CVs, ni en LinkedIn. Lo pidió
 Juan expresamente.
