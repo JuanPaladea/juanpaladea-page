@@ -3,7 +3,8 @@
 Lo que está publicado en el perfil. Sale de los mismos datos que `CLAUDE.md`, y se actualiza
 junto con el sitio y los CVs. El perfil principal está en inglés y tiene una versión en español.
 
-**Última revisión:** 2026-12-28: el titular ya no dice "Full-stack", y se corrigió Radiología en el
+**Última revisión:** 2026-12-29: En una nota tiene texto nuevo, y el IMIPP dice que Juan mantiene la web del
+instituto, en español e inglés. El 2026-12-28 el titular dejó de decir "Full-stack" y se corrigió Radiología en el
 Acerca de y en Formación, en español e inglés: es una carrera no finalizada. El 2026-12-25 se
 publicaron los textos y el cargo nuevo de Chatty, y se sumaron los enlaces a las webs de Chatty y del
 programa de la UTN en Experiencia. El resto se comparó contra el perfil el 2026-12-20.
@@ -110,9 +111,7 @@ español de los proyectos, así que se ven en inglés en los dos idiomas.
   gestión.
 - **En una nota · Ensalada mixta** · enunanota.com.ar: juego para cantar con amigos.
 
-**Pendiente de publicar (2026-12-29):** en los proyectos Libelulis y En una nota, cambiar la aptitud
-Netlify por Vercel si figura; en la experiencia del IMIPP, que diga que mantiene la web del instituto y
-no que la construyó. Texto nuevo de En una nota, en inglés:
+**Publicado el 2026-12-29:** el texto nuevo de En una nota:
 
 > A music game to sing along with friends: 16 curated playlists with more than 1,000 songs, built
 > without a framework and playable offline with your own audio. It has a daily challenge, duels by link,
