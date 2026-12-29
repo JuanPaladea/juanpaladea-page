@@ -15,7 +15,7 @@ export const ui = {
 
   viewProjects: { en: "View projects", es: "Ver proyectos" },
   getInTouch: { en: "Get in touch", es: "Contactame" },
-  downloadCv: { en: "Download CV", es: "Descargar CV" },
+  viewCv: { en: "View CV", es: "Ver CV" },
 
   work: { en: "Work", es: "Trabajo" },
   education: { en: "Education", es: "Formación" },
