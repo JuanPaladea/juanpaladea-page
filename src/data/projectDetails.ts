@@ -271,11 +271,11 @@ export const projectDetails: Record<string, ProjectDetail> = {
     context: {
       en: [
         "This started as a game we played at home without any software: someone plays a song, cuts it after a couple of seconds, and the first team to shout has to keep singing. Doing it by hand meant one person stuck on a phone all night, picking tracks and arguing about who shouted first.",
-        "So I built the referee. It is the project I am most attached to, because nobody asked for it and real people use it in a living room. It kept growing from there: a solo mode where you guess the title from fragments that get longer, then optional Google accounts and a ranking.",
+        "So I built the referee. It is the project I am most attached to, because nobody asked for it and real people use it in a living room. It kept growing from there: a solo mode where you guess the title from fragments that get longer, then optional Google accounts and a ranking, and later a daily challenge, duels by link, private leagues and phones that work as buzzers.",
       ],
       es: [
         "Empezó como un juego que hacíamos en casa sin ningún software: alguien pone una canción, la corta a los pocos segundos y el primer equipo en gritar tiene que seguirla cantando. Hacerlo a mano significaba que una persona quedaba pegada al teléfono toda la noche, eligiendo temas y discutiendo quién gritó primero.",
-        "Así que construí al árbitro. Es el proyecto al que más cariño le tengo, porque nadie lo pidió y lo usa gente real en un living. De ahí siguió creciendo: un modo un jugador donde adivinás el título con fragmentos cada vez más largos, y después cuentas opcionales con Google y un ranking.",
+        "Así que construí al árbitro. Es el proyecto al que más cariño le tengo, porque nadie lo pidió y lo usa gente real en un living. De ahí siguió creciendo: un modo un jugador donde adivinás el título con fragmentos cada vez más largos, después cuentas opcionales con Google y un ranking, y más tarde un desafío del día, duelos por link, ligas privadas y celulares que hacen de pulsador.",
       ],
     },
     decisions: {
@@ -286,11 +286,11 @@ export const projectDetails: Record<string, ProjectDetail> = {
         },
         {
           title: "A ranking the browser cannot fake",
-          body: "A leaderboard is only worth something if it cannot be cheated from the console. A solo game is recorded in Postgres while it is played, and SQL functions check each step: that the video is in the catalogue, that the title is right, and that enough time has passed. The database computes the points, never the browser.",
+          body: "A leaderboard is only worth something if it cannot be cheated from the console. A solo game is recorded in Postgres while it is played, and SQL functions check each step: that the video is in the catalogue, that the title is right, and that the whole game took as long as a person needs. The database computes the points, never the browser.",
         },
         {
           title: "Accounts are optional, and a function holds the keys",
-          body: "A Netlify Function verifies the Google token, opens an HttpOnly session and calls the SQL functions, so the browser never sees the database credentials. Without an account the game works exactly the same. The ranking shows a short name; email and photo are not stored.",
+          body: "A Vercel Function verifies the Google token, opens an HttpOnly session and calls the SQL functions, so the browser never sees the database credentials. You can play without an account. The ranking shows a short name; email and photo are not stored.",
         },
         {
           title: "IndexedDB for audio",
@@ -308,11 +308,11 @@ export const projectDetails: Record<string, ProjectDetail> = {
         },
         {
           title: "Un ranking que el navegador no puede falsear",
-          body: "Un ranking solo vale si no se puede trampear desde la consola. La partida de un jugador se va anotando en Postgres mientras se juega, y funciones SQL comprueban cada paso: que el video sea del catálogo, que el título sea el correcto y que haya pasado el tiempo necesario. Los puntos los calcula la base, nunca el navegador.",
+          body: "Un ranking solo vale si no se puede trampear desde la consola. La partida de un jugador se va anotando en Postgres mientras se juega, y funciones SQL comprueban cada paso: que el video sea del catálogo, que el título sea el correcto y que la partida entera haya durado lo que tarda una persona. Los puntos los calcula la base, nunca el navegador.",
         },
         {
           title: "Cuentas opcionales, y una función que guarda las claves",
-          body: "Una Netlify Function verifica el token de Google, abre una sesión HttpOnly y llama a las funciones SQL, así el navegador nunca ve las credenciales de la base. Sin cuenta, el juego funciona exactamente igual. En el ranking sale un nombre corto; el mail y la foto no se guardan.",
+          body: "Una Vercel Function verifica el token de Google, abre una sesión HttpOnly y llama a las funciones SQL, así el navegador nunca ve las credenciales de la base. Sin cuenta también se puede jugar. En el ranking sale un nombre corto; el mail y la foto no se guardan.",
         },
         {
           title: "IndexedDB para el audio",
@@ -337,8 +337,8 @@ export const projectDetails: Record<string, ProjectDetail> = {
       ],
     },
     next: {
-      en: "The obvious next step now that a backend exists is shared rooms, so teams on different phones see the same cut at the same moment. That means real-time state and reconciling clocks across devices, a harder problem than anything here, and the reason it is not built yet.",
-      es: "Ahora que hay backend, el siguiente paso obvio son las salas compartidas, para que equipos en distintos teléfonos vean el mismo corte en el mismo instante. Eso implica estado en tiempo real y conciliar relojes entre dispositivos, un problema más difícil que todo lo que hay acá, y la razón por la que todavía no está.",
+      en: "Each team can already use its phone as a buzzer, and the database decides who pressed first. What is missing is real time: today the main screen asks the database whether someone pressed. For every phone to hear the same cut at the same moment I would have to reconcile clocks across devices, a harder problem than anything here.",
+      es: "Cada equipo ya puede usar su celular como pulsador, y la base decide quién tocó primero. Lo que falta es el tiempo real: hoy la pantalla principal le pregunta a la base si alguien tocó. Para que todos los celulares escuchen el mismo corte en el mismo instante habría que conciliar relojes entre dispositivos, un problema más difícil que todo lo que hay acá.",
     },
     screens: [
       {
@@ -358,15 +358,16 @@ export const projectDetails: Record<string, ProjectDetail> = {
     snippet: {
       title: { en: "What the database checks", es: "Lo que comprueba la base" },
       caption: {
-        en: "This is part of the function that runs on every song. If the title is wrong, the video is not in the catalogue or too little time has passed, the database throws the game away.",
-        es: "Es parte de la función que corre en cada canción. Si el título no es el correcto, el video no está en el catálogo o pasó menos tiempo del necesario, la base descarta la partida.",
+        en: "This is part of the function that runs on every song. If the answer does not match the video in the catalogue, or a step is out of order, the database throws the game away.",
+        es: "Es parte de la función que corre en cada canción. Si la respuesta no coincide con el video del catálogo, o un paso está fuera de orden, la base descarta la partida.",
       },
-      code: `-- Con s intentos sonaron 1 + 2 + … + s segundos;
--- se dan 2 de margen por la red.
-if n <> cardinality(p.segundos) + 1 or p_segundos is null or p_segundos not between 0 and 6
+      code: `if n <> cardinality(p.segundos) + 1 or p_segundos is null or p_segundos not between 0 and 6
+   or v_pistas not between 0 and 2
    or (p_segundos > 0 and (
-     not exists (select 1 from public.catalogo_solo c where c.video = p.videos[n] and c.titulo = p_titulo)
-     or now() - p.sono_en < make_interval(secs => p_segundos * (p_segundos + 1) / 2.0 - 2)
+     v_audio < 1
+     or not exists (select 1 from public.catalogo_solo c
+                    where c.video = p.videos[n]
+                      and (case when p.modo = 'artista' then c.artista else c.titulo end) = p_titulo)
    )) then
   delete from public.partidas_en_curso where id = p_partida;
   return false;

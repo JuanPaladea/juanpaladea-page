@@ -11,7 +11,7 @@ const tech = {
   next: { name: "Next.js", icon: icon("nextjs") },
   supabase: { name: "Supabase", icon: icon("supabase") },
   neon: { name: "Neon", icon: icon("neon") },
-  netlify: { name: "Netlify", icon: icon("netlify") },
+  vercel: { name: "Vercel", icon: icon("vercel") },
   indexedDb: { name: "IndexedDB" },
   mcp: { name: "MCP", icon: icon("mcp") },
 } satisfies Record<string, Skill>;
@@ -69,7 +69,7 @@ export const projects: Project[] = [
     },
     demo: "https://vialolab.com/demo",
     demoLabel: { en: "Try the demo", es: "Probar la demo" },
-    stack: [tech.next, tech.typescript, tech.supabase, tech.postgres, tech.mcp],
+    stack: [tech.next, tech.typescript, tech.supabase, tech.postgres, tech.mcp, tech.vercel],
   },
   {
     id: "libelulis",
@@ -100,15 +100,15 @@ export const projects: Project[] = [
     },
     demo: "https://libelulis.com.ar/",
     demoLabel: { en: "Visit the store", es: "Ver la tienda" },
-    stack: [tech.next, tech.typescript, tech.supabase, tech.postgres, tech.netlify],
+    stack: [tech.next, tech.typescript, tech.supabase, tech.postgres, tech.vercel],
   },
   {
     id: "en-una-nota",
     category: { en: "Game", es: "Juego" },
     title: "En una nota · Ensalada mixta",
     description: {
-      en: "A party game for singing with friends: a hidden song plays, cuts off, and the first team to shout has to keep going. It runs on plain JavaScript and grew a solo mode, Google accounts and a ranking the database verifies by itself.",
-      es: "Un juego para cantar con amigos: suena una canción tapada, se corta, y el primer equipo en gritar tiene que seguirla. Está hecho en JavaScript puro y sumó modo un jugador, cuentas con Google y un ranking que verifica la propia base de datos.",
+      en: "A party game for singing with friends: a hidden song plays, cuts off, and the first team to shout has to keep going. It runs on plain JavaScript and grew a solo mode, a daily challenge, duels by link and a ranking the database verifies by itself.",
+      es: "Un juego para cantar con amigos: suena una canción tapada, se corta, y el primer equipo en gritar tiene que seguirla. Está hecho en JavaScript puro y sumó modo un jugador, desafío del día, duelos por link y un ranking que verifica la propia base de datos.",
     },
     highlights: {
       en: [
@@ -132,6 +132,6 @@ export const projects: Project[] = [
     demo: "https://enunanota.com.ar/",
     demoLabel: { en: "Play it", es: "Jugar" },
     repo: "https://github.com/JuanPaladea/en-una-nota-ensalada-mixta",
-    stack: [tech.javascript, tech.vite, tech.postgres, tech.neon, tech.netlify, tech.indexedDb],
+    stack: [tech.javascript, tech.vite, tech.postgres, tech.neon, tech.vercel, tech.indexedDb],
   },
 ];
