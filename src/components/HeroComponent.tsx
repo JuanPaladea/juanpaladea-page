@@ -94,8 +94,8 @@ const HeroComponent = () => {
             {t(ui.getInTouch)}
             <ArrowRightIcon className="h-4 w-4" />
           </a>
-          <a href={cvUrl[lang]} data-click={`cv-${lang}`} target="_blank" rel="noopener noreferrer" download className={ghost}>
-            {t(ui.downloadCv)}
+          <a href={cvUrl[lang]} data-click={`cv-${lang}`} target="_blank" rel="noopener noreferrer" className={ghost}>
+            {t(ui.viewCv)}
             <DocumentIcon className="h-4 w-4" />
           </a>
         </div>

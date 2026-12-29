@@ -48,7 +48,8 @@ showing the contact email address.
 ## CV
 
 The CV lives in this repo in both languages, as a print-styled page and a
-generated PDF. The hero button links to the PDF matching the visitor's language.
+generated PDF. The hero button opens the page matching the visitor's
+language in a new tab, so nobody has to download anything.
 
 | Source            | Output                             |
 | ----------------- | ---------------------------------- |

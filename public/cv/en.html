@@ -176,6 +176,32 @@
         color: var(--muted);
       }
 
+      @media screen and (max-width: 640px) {
+        body {
+          padding: 0;
+        }
+
+        .sheet {
+          padding: 28px 20px 40px;
+          box-shadow: none;
+          overflow-wrap: anywhere;
+        }
+
+        .entry-head {
+          flex-wrap: wrap;
+          gap: 0 14px;
+        }
+
+        .skills {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+
+        .skills dd {
+          margin-bottom: 8px;
+        }
+      }
+
       @page {
         size: A4;
         margin: 13mm 14mm;

@@ -32,10 +32,13 @@ export const pageDescription: Localized<string> = {
   es: "Juan Paladea es un desarrollador de Buenos Aires. Construye productos web de punta a punta con Node.js, TypeScript, PostgreSQL, React y Next.js, además de automatizaciones y agentes de IA. Creador de Vialo, una plataforma de gestión para laboratorios de investigación.",
 };
 
-/** Served from this domain so the link never breaks or changes permissions. */
+/**
+ * Served from this domain so the link never breaks or changes permissions.
+ * The page, not the PDF: some phones download a PDF instead of opening it.
+ */
 export const cvUrl: Record<Lang, string> = {
-  en: "/cv/juan-paladea-cv-en.pdf",
-  es: "/cv/juan-paladea-cv-es.pdf",
+  en: "/cv/en.html",
+  es: "/cv/es.html",
 };
 
 export const role: Localized<string> = {
